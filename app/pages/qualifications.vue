@@ -1,5 +1,26 @@
 <script setup>
-import { PencilRuler, Briefcase } from '@lucide/vue';
+import { PencilRuler, Briefcase, Calendar } from '@lucide/vue'
+
+const columns = [
+  {
+    heading: 'Education',
+    icon: PencilRuler,
+    items: [
+      { title: 'Bachelor in Information Technology', place: 'Lincoln University', years: '2022 - 2026' },
+      { title: '+2 / Intermediate in Management', place: 'Kankai Secondary School', years: '2019 - 2022' },
+      { title: 'SEE / SLC', place: 'Devkota Education Foundation', years: '2018' },
+    ],
+  },
+  {
+    heading: 'Work',
+    icon: Briefcase,
+    items: [
+      { title: 'UI / UX Designer', place: 'RodiLabs', years: '2026 - Present' },
+      { title: 'Front-End Developer', place: 'RodiLabs', years: '2026 - Present' },
+      { title: 'Blog Writer', place: 'Self', placeLink: '/blogs', years: 'Since 2026' },
+    ],
+  },
+]
 
 useSeoMeta({
   title: 'Qualifications — Sandesh Sedai',
@@ -8,97 +29,41 @@ useSeoMeta({
   ogDescription: 'Experience and education of Sandesh Sedai.',
 })
 </script>
+
 <template>
-    <div class="pt-10">
-        <div class="flex justify-center text-3xl font-bold text-stone-900">
-            Qualifications
-        </div>
-        <div class="flex justify-center p-1.3">
-            Experience & Education
-        </div>
+  <main class="max-w-5xl mx-auto px-6 md:px-8 pt-6 pb-24 text-stone-900">
+    <header class="text-center">
+      <h1 class="text-4xl md:text-5xl font-bold">Qualifications</h1>
+      <p class="text-stone-600 mt-2">Experience &amp; Education</p>
+    </header>
+
+    <div class="grid md:grid-cols-2 gap-14 md:gap-20 mt-16">
+      <section v-for="column in columns" :key="column.heading" :aria-labelledby="`${column.heading}-heading`">
+        <h2
+          :id="`${column.heading}-heading`"
+          class="flex items-center justify-center md:justify-start gap-3 text-lg font-bold"
+        >
+          <span class="w-10 h-10 flex items-center justify-center rounded-full border border-stone-800 bg-[#E5E0D8]">
+            <component :is="column.icon" :size="18" />
+          </span>
+          {{ column.heading }}
+        </h2>
+
+        <!-- Timeline -->
+        <ol class="relative mt-8 ml-5 border-l border-stone-800/40">
+          <li v-for="item in column.items" :key="item.title" class="relative pl-8 pb-10 last:pb-0">
+            <span class="absolute -left-[7px] top-2 w-3.5 h-3.5 rounded-full bg-stone-900 ring-4 ring-[#E8DFD8]" />
+            <h3 class="text-xl font-semibold">{{ item.title }}</h3>
+            <NuxtLink v-if="item.placeLink" :to="item.placeLink" class="block text-stone-700 mt-2 underline underline-offset-4 hover:text-stone-900">
+              {{ item.place }}
+            </NuxtLink>
+            <p v-else class="text-stone-700 mt-2">{{ item.place }}</p>
+            <p class="inline-flex items-center gap-2 text-sm text-stone-600 mt-2">
+              <Calendar :size="14" /> {{ item.years }}
+            </p>
+          </li>
+        </ol>
+      </section>
     </div>
-
-
-
-    <div class="flex justify-center gap-110 pt-20">
-
-
-        <div>
-
-            <div class="flex gap-3 text-lg font-bold text-stone-900">
-               <div>
-              <PencilRuler :size="24" />
-              </div>
-              
-              <div>
-                
-                <h3>Education</h3>
-                </div>
-            </div>
-
-            <div class="pt-8">
-                <h2 class="text-lg font-semibold text-stone-800">Bachelor in Information Technology</h2>
-
-                <p class="text-stone-600 pt-4">Lincoln University</p>
-                <p class="text-stone-600 pt-4">2022 - 2026</p>
-            </div>
-
-            <div class="pt-8">
-                <h2 class="text-lg font-semibold text-stone-800">+2 / Intermediate in Management</h2>
-                <p class="text-stone-600 pt-4">Kankai Secondary School</p>
-                <p class="text-stone-600 pt-4">2019 - 2022</p>
-
-            </div>
-
-            <div class="pt-8">
-                <h2 class="text-lg font-semibold text-stone-800">SEE / SLC</h2>
-                <p class="text-stone-600 pt-4">Devkota Education Foundation</p>
-                <p class="text-stone-600 pt-4">2018</p>
-            </div>
-
-
-
-        </div>
-
-
-
-        <div>
-             <div class="flex gap-3 text-lg font-bold text-stone-900">
-                <div>
-                    
-                    <Briefcase :size="24" />
-                </div>
-                <div>
-                <h3>Work</h3>
-                </div>
-            </div>
-                <div class="pt-8">
-                <h2 class="text-lg font-semibold text-stone-800">UI / UX Designer</h2>
-                <p class="text-stone-600 pt-4">RodiLabs</p>
-                <p class="text-stone-600 pt-4">2026 - Present</p>
-            </div>
-
-            <div class="pt-8">
-                <h2 class="text-lg font-semibold text-stone-800">Front-End Developer</h2>
-                <p class="text-stone-600 pt-4">RodiLabs</p>
-                <p class="text-stone-600 pt-4">2026 - Present</p>
-                
-            </div>
-
-            <div class="pt-8">
-                <h2 class="text-lg font-semibold text-stone-800">Blog Writer</h2>
-                <p class="text-stone-600 pt-4">Self</p>
-                <p class="text-stone-600 pt-4">Since 2026</p>
-            </div>
-
-
-
-        </div>
-
-
-
-    </div>
-
-
-
+  </main>
 </template>
