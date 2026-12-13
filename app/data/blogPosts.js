@@ -195,6 +195,155 @@ export const posts = [
     ],
   },
   {
+    slug: 'yelbong-adventure-fest-cycling-kalimpong',
+    title: 'Yelbong Adventure Fest: four days on the bike in Kalimpong',
+    date: '2026-12-14',
+    topic: 'Travel',
+    readTime: '4 min read',
+    excerpt:
+      'Eleven of us from Jhapa Cycling Club rode from Birtamode into the hills of Kalimpong. Uphill climbs, a waterfall swim, paragliding and 100 km back home.',
+    body: [
+      'In January 2026, eleven of us cyclists from Jhapa Cycling Club rode across the border to Yelbong. Yelbong is a beautiful village in Kalimpong District, West Bengal, India.',
+      'We were there because the Yelbong Adventure Festival invited us. And what a festival it was: adventurous, artistic, sustainable and thoughtful.',
+      {
+        type: 'facts',
+        items: [
+          { label: 'Dates', value: '9 to 12 January 2026' },
+          { label: 'Riders', value: '11, from Jhapa Cycling Club' },
+          { label: 'Route', value: 'Birtamode → Panitanki → Bagrakote → Yelbong → Pemling → Yelbong → Birtamode' },
+          { label: 'Hardest bit', value: '16.5 km and 700 m of climbing up to Yelbong' },
+          { label: 'Best surprise', value: 'Pemling Waterfall' },
+          { label: 'Longest day', value: 'About 100 km back home' },
+        ],
+      },
+
+      {
+        type: 'day',
+        day: 'Day 1 · 9 January',
+        title: 'Birtamode to Yelbong',
+        stops: [
+          { time: '', text: 'Rode from Birtamode to Panitanki.' },
+          { time: '', text: 'Took a pickup to Bagrakote.' },
+          { time: '', text: 'Rode 16.5 km from Bagrakote and climbed 700 m to reach Yelbong.' },
+        ],
+        after: ['The pickup saved our legs for the climb. The climb still took everything we had left.'],
+      },
+      {
+        type: 'day',
+        day: 'Day 2 · 10 January',
+        title: 'Yelbong to Pemling, 27 km',
+        stops: [
+          { time: '', text: 'Left Yelbong.' },
+          { time: '', text: 'Rode through Chuikhim, Nimbong and Barbot.' },
+          { time: '', text: 'Reached Pemling Waterfall.' },
+        ],
+        after: [
+          'It was mostly uphill, but we had plenty of rest. Members of Robust Hepta rode with us and looked after us the whole way. Thanks to their team.',
+          'Kids and villagers came out to greet us on the way. They were so excited to see a group of cyclists.',
+          'We were told we were the first group of cyclists to reach Pemling Waterfall. We stayed in a fantastic lodge in the middle of the jungle.',
+        ],
+      },
+      {
+        type: 'list',
+        items: [
+          'Long talks with the locals.',
+          'A bonfire.',
+          'Tongba.',
+          'Unlimited tea and music.',
+          'And, not to mention, a swim in the chilly cold water of the waterfall.',
+        ],
+      },
+      {
+        type: 'day',
+        day: 'Day 3 · 11 January',
+        title: 'Pemling back to Yelbong, and paragliding',
+        stops: [
+          { time: '', text: 'Left Pemling for Yelbong.' },
+          { time: '', text: 'Stopped at Odham waterfall, near Barbot.' },
+          { time: '', text: 'Went paragliding at Chuikhim.' },
+          { time: '', text: 'Back in Yelbong.' },
+        ],
+        after: [
+          'The highlight of the day was paragliding at Chuikhim. It was organised by Khukuri Adventure and supported by Adventure Zone Sikkim.',
+        ],
+      },
+      {
+        type: 'day',
+        day: 'Day 4 · 12 January',
+        title: 'Yelbong to Birtamode, about 100 km',
+        stops: [
+          { time: '', text: 'Left Yelbong.' },
+          { time: '', text: 'Rode down through the winding Selroti bridge.' },
+          { time: '', text: 'Reached Birtamode.' },
+        ],
+        after: ['About 100 km in one day, all the way home.'],
+      },
+      {
+        type: 'note',
+        label: 'Thank you',
+        text: 'Yelbong Adventure Festival for inviting us and for all the experience, Robust Hepta for riding with us, and Khukuri Adventure and Adventure Zone Sikkim for the paragliding.',
+      },
+      'Rides like this are why I love cycling. A border is just a line on a map. The people on both sides waved at us the same way.',
+      { type: 'link', to: '/blogs/long-ride-tips-before-you-go', text: 'My long ride tips' },
+    ],
+  },
+  {
+    slug: 'kora-cycling-challenge-2025-2026',
+    title: 'Kora 2025 and 2026: riding for a cause',
+    date: '2026-12-14',
+    topic: 'Stories',
+    readTime: '3 min read',
+    excerpt:
+      'Every July, thousands of people across Nepal get on their bikes for Kora. I rode it in 2025 and again in 2026. Here is what Kora is and why I keep going back.',
+    body: [
+      'Kora is a cycling challenge that happens every year on the third Saturday of July. You ride, and the kilometres you ride help raise money for a cause. I rode it in 2025, and I was back again in 2026.',
+
+      { type: 'heading', text: 'What is Kora?' },
+      'A kora is a walk around a holy place. Kora the cycling challenge takes that idea and puts it on a bike.',
+      'Kora started in 2011 with only 35 riders going around the Kathmandu Valley. It was started by Raj Gyawali of Socialtours. Now it is co-organised by Cycle City Network Nepal and Pangro Outdoor Events.',
+      'Today it is the biggest cycling event in Nepal. On the same day, people ride in dozens of places across Nepal, and even in other countries. Jhapa was one of the first places outside Kathmandu to join.',
+      'Rides go from 25 km all the way to the 165 km Ultra, and there are short rides for kids too. It is not a race. There are no winners, no podiums and no prize money. You just show up and ride.',
+
+      { type: 'heading', text: 'Ride for a cause' },
+      'This is the part I like most. Every year Kora picks a cause. Friends, family and supporters give money for each kilometre a rider covers. So every kilometre you ride means something.',
+      'Over the years, Kora has raised more than Rs 8 million for charity.',
+      {
+        type: 'facts',
+        items: [
+          { label: 'Kora 2025', value: 'Saturday, 19 July · the 15th Kora' },
+          { label: '2025 cause', value: 'Solar home systems for the Danuwar community near Melamchi Bazaar, Sindhupalchowk' },
+          { label: 'Kora 2026', value: 'Saturday, 18 July' },
+          { label: '2026 cause', value: 'Project Edukick in Sarlahi, helping 400 children stay in school' },
+        ],
+      },
+
+      { type: 'heading', text: 'Kora 2025' },
+      'In 2025 I rode Kora in Jhapa. Riding with so many people on the same day, all over Nepal, felt special. And knowing the money would go to light up homes in Sindhupalchowk made every kilometre feel worth it.',
+
+      { type: 'heading', text: 'Jhapa Kora 2026' },
+      'On 18 July 2026 I was back for #JhapaKora26. We got our red Kora 26 jerseys with JHAPA KORA on them, and there were riders of every age, kids included, in their helmets.',
+      'At the finish we got our medals and took a big group photo, everyone with fists and fingers up in the air. That photo says it all.',
+      'This year the money went to Project Edukick in Sarlahi. It helps 400 children stay in school, away from child labour and early marriage.',
+      'And across Nepal, Kora 26 was the biggest one so far:',
+      {
+        type: 'facts',
+        items: [
+          { label: 'Riders in 2026', value: '7,567' },
+          { label: 'Places', value: '43 communities' },
+          { label: 'Distance pledged', value: '394,739 km, almost ten times around the Earth' },
+          { label: 'Women riders', value: '1,237, the most ever' },
+        ],
+      },
+      {
+        type: 'note',
+        label: 'Want to join?',
+        text: 'Kora happens on the third Saturday of every July. Keep an eye on the Kora Challenge page and your local cycling club around June to register.',
+      },
+      'Two years in a row now. See you on the road at Kora 2027.',
+      { type: 'link', to: '/blogs/yelbong-adventure-fest-cycling-kalimpong', text: 'Read about our Yelbong ride with Jhapa Cycling Club' },
+    ],
+  },
+  {
     slug: 'tinjure-gufa-pokhari-tmj',
     title: 'Tinjure and Gufa Pokhari: a gem the road forgot',
     date: '2026-12-14',
