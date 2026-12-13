@@ -1,6 +1,10 @@
 <script setup>
-import { ArrowLeft, ArrowRight, Clock } from '@lucide/vue'
+import { Icon } from '@iconify/vue'
+import { ArrowLeft, ArrowRight, Clock, Link2, Check } from '@lucide/vue'
 import { posts, findPost, formatDate } from '~/data/blogPosts'
+
+// Build a fresh page for each story, so links between stories always update.
+definePageMeta({ key: (route) => route.fullPath })
 
 const route = useRoute()
 const post = findPost(route.params.slug)
@@ -9,7 +13,33 @@ if (!post) {
   throw createError({ statusCode: 404, statusMessage: 'Story not found', fatal: true })
 }
 
-const moreStories = posts.filter((other) => other.slug !== post.slug).slice(0, 2)
+// Same-topic stories first, then the newest of the rest.
+const newestFirst = [...posts].sort((a, b) => b.date.localeCompare(a.date))
+const moreStories = [
+  ...newestFirst.filter((other) => other.slug !== post.slug && other.topic === post.topic),
+  ...newestFirst.filter((other) => other.slug !== post.slug && other.topic !== post.topic),
+].slice(0, 3)
+
+// "In this story" list, for longer posts with several section headings.
+const headingId = (text) => text.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/(^-|-$)/g, '')
+const sections = post.body
+  .filter((block) => block?.type === 'heading')
+  .map((block) => ({ id: headingId(block.text), text: block.text }))
+
+// Share buttons
+const pageUrl = useRequestURL().href
+const shareText = encodeURIComponent(`${post.title} — ${pageUrl}`)
+const shareLinks = [
+  { name: 'WhatsApp', icon: 'fa6-brands:whatsapp', href: `https://wa.me/?text=${shareText}` },
+  { name: 'Facebook', icon: 'fa6-brands:facebook', href: `https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent(pageUrl)}` },
+  { name: 'X (Twitter)', icon: 'fa6-brands:x-twitter', href: `https://twitter.com/intent/tweet?text=${shareText}` },
+]
+const copied = ref(false)
+async function copyLink() {
+  await navigator.clipboard.writeText(window.location.href)
+  copied.value = true
+  setTimeout(() => (copied.value = false), 2000)
+}
 
 useSeoMeta({
   title: `${post.title} — Explorer Sandesh`,
@@ -18,10 +48,32 @@ useSeoMeta({
   ogDescription: post.excerpt,
   ogImage: post.image,
   ogType: 'article',
+  articlePublishedTime: post.date,
+  articleSection: post.topic,
+})
+
+// Tells search engines this page is a blog post, who wrote it and when.
+useHead({
+  script: [
+    {
+      type: 'application/ld+json',
+      innerHTML: JSON.stringify({
+        '@context': 'https://schema.org',
+        '@type': 'BlogPosting',
+        headline: post.title,
+        description: post.excerpt,
+        datePublished: post.date,
+        articleSection: post.topic,
+        author: { '@type': 'Person', name: 'Sandesh Sedai' },
+        mainEntityOfPage: pageUrl,
+      }),
+    },
+  ],
 })
 </script>
 
 <template>
+  <div>
   <main class="max-w-3xl mx-auto px-6 md:px-8 pb-20 text-stone-900">
     <NuxtLink to="/blogs" class="inline-flex items-center gap-2 text-sm font-semibold hover:underline mt-2">
       <ArrowLeft :size="16" /> All stories
@@ -43,11 +95,21 @@ useSeoMeta({
       </p>
 
       <img
+        v-if="post.image"
         :src="post.image"
         :alt="post.imageAlt"
         fetchpriority="high"
         class="w-full aspect-[4/3] object-cover border border-stone-800 mt-10"
       />
+
+      <nav v-if="sections.length >= 3" aria-labelledby="toc-heading" class="mt-10 border border-stone-800 bg-[#E5E0D8] p-5">
+        <h2 id="toc-heading" class="text-sm font-semibold uppercase tracking-widest text-stone-600">In this story</h2>
+        <ol class="mt-3 space-y-1.5 list-decimal pl-5 marker:text-stone-500">
+          <li v-for="section in sections" :key="section.id">
+            <a :href="`#${section.id}`" class="hover:underline underline-offset-4">{{ section.text.replace(/^\d+\.\s*/, '') }}</a>
+          </li>
+        </ol>
+      </nav>
 
       <div class="mt-10 space-y-6 text-lg leading-relaxed text-stone-800">
         <template v-for="(block, index) in post.body" :key="index">
@@ -55,7 +117,7 @@ useSeoMeta({
           <p v-if="typeof block === 'string'">{{ block }}</p>
 
           <!-- Section heading -->
-          <h2 v-else-if="block.type === 'heading'" class="font-serif text-2xl md:text-3xl font-bold text-stone-900 pt-6">
+          <h2 v-else-if="block.type === 'heading'" :id="headingId(block.text)" class="scroll-mt-6 font-serif text-2xl md:text-3xl font-bold text-stone-900 pt-6">
             {{ block.text }}
           </h2>
 
@@ -127,6 +189,30 @@ useSeoMeta({
       </div>
 
       <p class="mt-12 font-serif text-lg italic text-stone-600">— Sandesh</p>
+
+      <!-- Share -->
+      <div class="mt-10 flex flex-wrap items-center gap-3 border-y border-stone-800/30 py-5">
+        <p class="font-semibold mr-2">Liked this? Share it</p>
+        <a
+          v-for="link in shareLinks"
+          :key="link.name"
+          :href="link.href"
+          :aria-label="`Share on ${link.name}`"
+          target="_blank"
+          rel="noopener"
+          class="w-10 h-10 inline-flex items-center justify-center border border-stone-800 rounded-full hover:bg-stone-900 hover:text-[#E8DFD8] transition-colors"
+        >
+          <Icon :icon="link.icon" class="w-5 h-5" />
+        </a>
+        <button
+          type="button"
+          class="h-10 inline-flex items-center gap-2 px-4 border border-stone-800 rounded-full text-sm font-semibold hover:bg-stone-900 hover:text-[#E8DFD8] transition-colors cursor-pointer"
+          @click="copyLink"
+        >
+          <Check v-if="copied" :size="16" /><Link2 v-else :size="16" />
+          {{ copied ? 'Link copied' : 'Copy link' }}
+        </button>
+      </div>
     </article>
 
     <section class="mt-16 border-t border-stone-800 pt-8" aria-labelledby="more-heading">
@@ -143,4 +229,6 @@ useSeoMeta({
       </ul>
     </section>
   </main>
+  <BlogFooter />
+  </div>
 </template>

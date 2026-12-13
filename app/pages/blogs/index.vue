@@ -1,6 +1,6 @@
 <script setup>
 import { Icon } from '@iconify/vue'
-import { Sparkles, ArrowRight, Clock } from '@lucide/vue'
+import { Sparkles, ArrowRight, Clock, Search, X } from '@lucide/vue'
 import avatar from '~/assests/images/web/blog/avatar.jpg'
 import { posts, topics, formatDate } from '~/data/blogPosts'
 
@@ -8,15 +8,44 @@ const newestFirst = [...posts].sort((a, b) => b.date.localeCompare(a.date))
 const featured = newestFirst.find((post) => post.featured) ?? newestFirst[0]
 const others = newestFirst.filter((post) => post !== featured)
 
-const activeTopic = ref('All')
-const shownPosts = computed(() =>
-  activeTopic.value === 'All'
-    ? others
-    : others.filter((post) => post.topic === activeTopic.value),
-)
+// Guides get their own strip near the top, so readers planning a trip find them fast.
+const guides = newestFirst.filter((post) => post.topic === 'Guides').slice(0, 3)
+
+// The topic can come from the address, e.g. /blogs?topic=Guides (used by the footer links).
+const route = useRoute()
+const topicFromRoute = () => (topics.includes(route.query.topic) ? route.query.topic : 'All')
+const activeTopic = ref(topicFromRoute())
+watch(() => route.query.topic, () => { activeTopic.value = topicFromRoute() })
+
+function chooseTopic(topic) {
+  activeTopic.value = topic
+  navigateTo({ query: topic === 'All' ? {} : { topic } }, { replace: true })
+}
+
+function showAllGuides() {
+  chooseTopic('Guides')
+  nextTick(() => document.getElementById('stories')?.scrollIntoView({ behavior: 'smooth' }))
+}
+
+const search = ref('')
+const searching = computed(() => search.value.trim().length > 0)
+const shownPosts = computed(() => {
+  // While searching, look through every story, the featured one too.
+  const words = search.value.trim().toLowerCase().split(/\s+/).filter(Boolean)
+  let list = searching.value ? newestFirst : others
+  if (activeTopic.value !== 'All') list = list.filter((post) => post.topic === activeTopic.value)
+  if (words.length) {
+    list = list.filter((post) => {
+      const text = `${post.title} ${post.excerpt} ${post.topic}`.toLowerCase()
+      return words.every((word) => text.includes(word))
+    })
+  }
+  return list
+})
+const countFor = (topic) => (topic === 'All' ? posts.length : posts.filter((post) => post.topic === topic).length)
 
 const socials = [
-  { name: 'Instagram', icon: 'fa6-brands:instagram', href: 'https://instagram.com' },
+  { name: 'Instagram', icon: 'fa6-brands:instagram', href: 'https://instagram.com/sedaisandesh' },
   { name: 'Facebook', icon: 'fa6-brands:facebook', href: 'https://facebook.com' },
   { name: 'X (Twitter)', icon: 'fa6-brands:x-twitter', href: 'https://twitter.com' },
   { name: 'LinkedIn', icon: 'fa6-brands:linkedin', href: 'https://linkedin.com' },
@@ -34,6 +63,7 @@ useSeoMeta({
 </script>
 
 <template>
+  <div>
   <main class="max-w-5xl mx-auto px-6 md:px-8 pb-20 text-stone-900">
     <!-- Welcome -->
     <section class="bg-[#E5E0D8] border border-stone-800 p-8 md:p-14 mt-4">
@@ -103,11 +133,38 @@ useSeoMeta({
       </NuxtLink>
     </section>
 
+    <!-- Guides for planning a trip -->
+    <section v-if="guides.length" class="mt-16" aria-labelledby="guides-heading">
+      <div class="flex items-end justify-between gap-4 mb-5">
+        <h2 id="guides-heading" class="text-sm font-semibold uppercase tracking-widest text-stone-600">
+          Plan your own trip
+        </h2>
+        <button type="button" class="text-sm font-semibold hover:underline underline-offset-4 cursor-pointer" @click="showAllGuides">
+          All guides →
+        </button>
+      </div>
+      <ul class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+        <li v-for="guide in guides" :key="guide.slug">
+          <NuxtLink :to="`/blogs/${guide.slug}`" class="group block h-full border border-stone-800 bg-[#E5E0D8]">
+            <div class="aspect-[16/10] overflow-hidden border-b border-stone-800">
+              <img :src="guide.image" :alt="guide.imageAlt" loading="lazy" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" />
+            </div>
+            <div class="p-5">
+              <p class="text-xs font-semibold uppercase tracking-widest text-stone-600">Guide · {{ guide.readTime }}</p>
+              <h3 class="font-serif text-xl font-bold leading-snug mt-2 group-hover:underline decoration-2 underline-offset-4">
+                {{ guide.title }}
+              </h3>
+            </div>
+          </NuxtLink>
+        </li>
+      </ul>
+    </section>
+
     <!-- All stories -->
-    <section class="mt-16" aria-labelledby="stories-heading">
+    <section id="stories" class="mt-16 scroll-mt-6" aria-labelledby="stories-heading">
       <div class="flex flex-col md:flex-row md:items-end md:justify-between gap-4 mb-4">
         <h2 id="stories-heading" class="text-sm font-semibold uppercase tracking-widest text-stone-600">
-          More stories
+          {{ searching ? 'Search results' : 'More stories' }}
         </h2>
 
         <div class="flex flex-wrap gap-2" role="group" aria-label="Filter stories by topic">
@@ -118,12 +175,32 @@ useSeoMeta({
             :aria-pressed="activeTopic === topic"
             class="px-4 py-1.5 text-sm font-semibold border border-stone-800 rounded-full transition-colors cursor-pointer"
             :class="activeTopic === topic ? 'bg-stone-900 text-[#E8DFD8]' : 'hover:bg-stone-900/10'"
-            @click="activeTopic = topic"
+            @click="chooseTopic(topic)"
           >
-            {{ topic }}
+            {{ topic }} <span class="opacity-60 font-normal">{{ countFor(topic) }}</span>
           </button>
         </div>
       </div>
+
+      <label class="relative block mb-6">
+        <span class="sr-only">Search stories</span>
+        <Search :size="18" class="absolute left-4 top-1/2 -translate-y-1/2 text-stone-600 pointer-events-none" />
+        <input
+          v-model="search"
+          type="search"
+          placeholder="Search stories — try “Lumbini”, “bike” or “trek”"
+          class="w-full appearance-none [&::-webkit-search-cancel-button]:hidden bg-[#E5E0D8] border border-stone-800 py-3 pl-11 pr-11 text-base placeholder:text-stone-500 focus:outline-none focus:ring-2 focus:ring-stone-800"
+        />
+        <button
+          v-if="searching"
+          type="button"
+          aria-label="Clear search"
+          class="absolute right-3 top-1/2 -translate-y-1/2 p-1 text-stone-600 hover:text-stone-900 cursor-pointer"
+          @click="search = ''"
+        >
+          <X :size="18" />
+        </button>
+      </label>
 
       <ul class="border-t border-stone-800">
         <li v-for="post in shownPosts" :key="post.slug" class="border-b border-stone-800/30">
@@ -141,6 +218,7 @@ useSeoMeta({
               </p>
             </div>
             <img
+              v-if="post.image"
               :src="post.image"
               :alt="post.imageAlt"
               loading="lazy"
@@ -151,7 +229,8 @@ useSeoMeta({
       </ul>
 
       <p v-if="shownPosts.length === 0" class="py-10 text-center text-stone-600">
-        No {{ activeTopic.toLowerCase() }} stories here yet — soon!
+        <template v-if="searching">No stories match “{{ search.trim() }}” yet.</template>
+        <template v-else>No {{ activeTopic.toLowerCase() }} stories here yet — soon!</template>
       </p>
     </section>
 
@@ -178,4 +257,6 @@ useSeoMeta({
       </div>
     </section>
   </main>
+  <BlogFooter />
+  </div>
 </template>

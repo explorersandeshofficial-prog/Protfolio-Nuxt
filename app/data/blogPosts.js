@@ -20,7 +20,7 @@ function photo(name) {
   return src
 }
 
-export const topics = ['Travel', 'Stories', 'Tech']
+export const topics = ['Travel', 'Guides', 'Stories', 'Tech']
 
 export const posts = [
   {
@@ -192,6 +192,121 @@ export const posts = [
           'Time to say goodbye and head back to our homes, with tired legs, happy hearts and memories for a lifetime.',
         ],
       },
+    ],
+  },
+  {
+    slug: 'tinjure-gufa-pokhari-tmj',
+    title: 'Tinjure and Gufa Pokhari: a gem the road forgot',
+    date: '2026-12-14',
+    topic: 'Travel',
+    readTime: '4 min read',
+    excerpt:
+      'A plan from long ago: Dharan, Dhankuta, a night at Gufa Pokhari and a long talk with the people of Tinjure about what their village has lost.',
+    image: photo('tmj-sunset-bike'),
+    imageAlt: 'Sandesh on his motorbike at sunset, looking at snowy peaks above the clouds',
+    body: [
+      'This trip was a plan from long back. We finally rode through Dharan and Dhankuta, and decided to spend the night at Gufa Pokhari. In the morning we explored Gufa Pokhari, then came back to Tinjure.',
+      {
+        type: 'facts',
+        items: [
+          { label: 'Route', value: 'Dharan → Dhankuta → Gufa Pokhari → Tinjure' },
+          { label: 'Area', value: 'Tinjure–Milke–Jaljale (TMJ)' },
+          { label: 'Tinjure', value: 'about 2,870 m' },
+          { label: 'Best known for', value: 'Lali Gurans (rhododendron) forests' },
+        ],
+      },
+      {
+        type: 'gallery',
+        images: [
+          {
+            src: photo('tmj-rest-grass'),
+            alt: 'Sandesh in a puffer jacket and sunglasses lying on the grass',
+            caption: 'A short rest on the grass.',
+          },
+          {
+            src: photo('tmj-berries-pond-sign'),
+            alt: 'A hand full of small red wild berries in front of a pond sign',
+            caption: 'Wild berries by the pond.',
+          },
+        ],
+      },
+
+      { type: 'heading', text: 'What the people of Tinjure told us' },
+      'Tinjure used to be a favourite route for trekkers heading to Kanchenjunga Base Camp. It was a good, lively village.',
+      'But the locals told us it has been getting smaller. Because of a lack of proper education and political instability, the road never became what it should be. And the biggest problem of all is water. Without enough water, people have been leaving.',
+      'We sat with them and talked for a long time: old stories from inside the village, its main problems, and what could fix them. In short, we had a great time with the locals.',
+      {
+        type: 'note',
+        label: 'What I took home',
+        text: 'A place can be beautiful and still struggle. Roads, water and schools decide whether a village grows or empties out.',
+      },
+
+      { type: 'heading', text: 'Why TMJ is a gem of Nepal' },
+      'The Tinjure–Milke–Jaljale area spreads across Terhathum, Sankhuwasabha and Taplejung. It was declared a Rhododendron Conservation Area in 1998. Tinjure alone has up to 25 kinds of rhododendron. That is a lot of Lali Gurans, our national flower.',
+      {
+        type: 'image',
+        src: rhododendronHills,
+        alt: 'Red rhododendrons in bloom in a green forest, with a cloudy hill behind',
+        caption: 'Lali Gurans in bloom on the way.',
+      },
+      'We were short on time and the weather did not open up properly, so we could not catch the big mountain views. Still, the clouds gave us a little gift in the evening.',
+      {
+        type: 'image',
+        src: photo('tmj-sunset-flower'),
+        alt: 'Sandesh holding a red rhododendron flower at sunset, with his bike and a power tower behind',
+        caption: 'Evening, with a Lali Gurans in hand.',
+      },
+      'We Nepali can proudly say that TMJ is one of the gems of Nepal. Everyone must experience these places, for at least a few days.',
+    ],
+  },
+  {
+    slug: 'sandakpur-land-rover-ride-plan-b',
+    title: 'Plan A failed, so we took a 1968 Land Rover to Sandakpur',
+    date: '2026-12-14',
+    topic: 'Travel',
+    readTime: '4 min read',
+    excerpt:
+      'A puncture, bad weather and a U-turn at Beteni Bazar. Then Plan B: an old Land Rover, Lali Gurans, firewood for a freezing night and my first ever snow.',
+    body: [
+      'Some trips go exactly as planned. This was not one of them, and I am glad.',
+
+      { type: 'heading', text: 'Plan A: towards Timbung Pokhari' },
+      'Plan A was to ride through Gopetar to Chyanthapu. From there, Timbung Pokhari is a lake at more than 4,300 m on the border of Panchthar and Taplejung, about two days on foot.',
+      'Not to mention the puncture somewhere between Tharpu and Oyam.',
+      'When we reached Beteni Bazar, we could see the weather was too challenging for us. We cared more about our health and our time than about the lake, so we turned back to Phidim.',
+      {
+        type: 'note',
+        label: 'Lesson',
+        text: 'Turning back is part of the plan. The mountain will still be there next season.',
+      },
+
+      { type: 'heading', text: 'Plan B: Sandakpur, 3,636 m' },
+      'So we made a Plan B. We rode to Bibalyate Bazar, left the bikes, and climbed into a 1968 Land Rover. It took us through Kala Pokhari all the way up to Sandakpur.',
+      'Sandakpur sits at 3,636 m on the Singalila ridge, right on the Nepal–India border, and it is the highest point of Ilam. On a clear day you can see Everest, Kanchenjunga, Lhotse and Makalu from the top. The old Land Rovers are still the ones that can handle these roads.',
+      {
+        type: 'facts',
+        items: [
+          { label: 'Plan A', value: 'Gopetar → Tharpu → Oyam → Beteni Bazar → back to Phidim' },
+          { label: 'Plan B', value: 'Bibalyate Bazar → Kala Pokhari → Sandakpur' },
+          { label: 'Ride', value: 'A 1968 Land Rover' },
+          { label: 'Top', value: '3,636 m' },
+        ],
+      },
+
+      { type: 'heading', text: 'What made it special' },
+      {
+        type: 'list',
+        items: [
+          'The Lali Gurans, red all along the way.',
+          'Collecting firewood ourselves for a freezing night.',
+          'A long, bumpy ride in the old Land Rover.',
+          'Laughs and endless cups of tea.',
+          'My first ever snow!',
+          'And, just for a moment, a little view of the mountains.',
+        ],
+      },
+      'Plan A gave us a puncture and a U-turn. Plan B gave us snow. Sometimes the second plan is the one you remember.',
+      { type: 'link', to: '/blogs/long-ride-tips-before-you-go', text: 'My long ride tips' },
     ],
   },
   {
@@ -372,7 +487,7 @@ export const posts = [
     slug: 'long-ride-tips-before-you-go',
     title: 'Long ride tips I learned on the road',
     date: '2026-12-13',
-    topic: 'Travel',
+    topic: 'Guides',
     readTime: '5 min read',
     excerpt:
       'Check the bike, wear the right gear, skip night riding and leave early. Simple rules that make a long ride safe and actually fun.',
@@ -480,6 +595,170 @@ export const posts = [
       'Some journeys end, but the memories stay. ❤️',
       'Until next time, brothers! 🏔️',
       { type: 'link', to: '/blogs/kanchenjunga-south-base-camp-trek-itinerary', text: 'See the full day-by-day itinerary with times' },
+    ],
+  },
+  {
+    slug: 'first-visit-to-lumbini-guide',
+    title: 'A first visit to Lumbini: what to know',
+    date: '2026-12-13',
+    topic: 'Guides',
+    readTime: '3 min read',
+    excerpt:
+      'Where to start, when to go and how to get around the birthplace of the Buddha, from someone who just went for the first time.',
+    image: photo('ride-mayadevi-friends'),
+    imageAlt: 'Sandesh in a Dhaka topi standing barefoot with a friend in front of the Maya Devi Temple',
+    body: [
+      'I visited Lumbini for the first time on my ride from Itahari. It is bigger and calmer than I expected. Here is what I wish I had known before going.',
+
+      { type: 'heading', text: 'What Lumbini is' },
+      'Lumbini is the birthplace of Siddhartha Gautama, the Buddha. It has been a UNESCO World Heritage Site since 1997.',
+      'The whole area follows a master plan by the Japanese architect Kenzo Tange, approved in 1978. It has three parts:',
+      {
+        type: 'list',
+        items: [
+          'The Sacred Garden: the Maya Devi Temple, the Ashoka Pillar and the old brick ruins. This is the heart of Lumbini.',
+          'The Monastic Zone: monasteries built by different countries. The east side is for the Theravada tradition, and the west side for Mahayana and Vajrayana.',
+          'New Lumbini Village: where the visitor facilities are.',
+        ],
+      },
+
+      { type: 'heading', text: 'Don’t miss' },
+      {
+        type: 'list',
+        items: [
+          'The Maya Devi Temple, built over the spot where the Buddha is believed to have been born.',
+          'The Ashoka Pillar, put up by Emperor Ashoka. Its inscription is the proof that this is the Buddha’s birthplace.',
+          'A few of the monasteries in the Monastic Zone. Each one looks like it came from a different country, because it did.',
+          'The Lumbini Gate at night, when it is lit up in green and gold.',
+        ],
+      },
+
+      { type: 'heading', text: 'Tips from my visit' },
+      {
+        type: 'list',
+        items: [
+          'Go early. We were there before 8 AM. It was misty, quiet and cool, and there were very few people.',
+          'Wear shoes that are easy to take off. You go barefoot near the temple.',
+          'The area is big. Hire a bicycle or an e-rickshaw for the Monastic Zone instead of walking it all.',
+          'Keep your voice low and dress simply. People come here to pray and meditate.',
+          'Sit for ten minutes under a tree near the temple. Honestly, it was the best part of my visit.',
+        ],
+      },
+      {
+        type: 'image',
+        src: photo('ride-mayadevi-meditate'),
+        alt: 'A silhouette of Sandesh meditating between two trees, with the white Maya Devi Temple behind',
+        caption: 'Ten quiet minutes in front of the Maya Devi Temple.',
+      },
+      { type: 'link', to: '/blogs/itahari-to-lumbini-chitwan-janakpur-ride', text: 'Read the full ride to Lumbini' },
+    ],
+  },
+  {
+    slug: 'one-day-in-janakpur-guide',
+    title: 'One day in Janakpur: temples, ponds and a railway',
+    date: '2026-12-13',
+    topic: 'Guides',
+    readTime: '3 min read',
+    excerpt:
+      'Janaki Mandir in the morning, Dhanushadham before lunch and a walk on the old railway. A simple plan for one day in Janakpur.',
+    image: photo('ride-janaki-mandir'),
+    imageAlt: 'The white, many-domed Janaki Mandir with visitors in the courtyard',
+    body: [
+      'Janakpur is the city of Sita, and it is full of temples and ponds. We had one morning there on our ride, and this is how I would plan a day.',
+
+      { type: 'heading', text: 'Morning: Janaki Mandir' },
+      'Start at Janaki Mandir, the temple of Sita. It was built in 1910 by Queen Vrisha Bhanu of Tikamgarh, and mixes Mughal and Rajput styles. People also call it the Nau Lakha Mandir, after the nine lakh it is said to have cost.',
+      'Go early, when the courtyard is calm. Come back after dark too, because the temple is lit up at night.',
+
+      { type: 'heading', text: 'Around the temple' },
+      {
+        type: 'list',
+        items: [
+          'Ram Mandir: the temple of Lord Ram, a short walk away.',
+          'Vivah Mandap: where the wedding of Ram and Sita is acted out every year during Vivah Panchami, in November or early December. Janakpur is at its busiest then.',
+          'The ponds: Janakpur has many sacred ponds. Ganga Sagar and Dhanush Sagar are close to the temple.',
+          'Mithila art: look for the bright Mithila paintings on walls and in shops.',
+        ],
+      },
+
+      { type: 'heading', text: 'Late morning: the railway' },
+      'Janakpur has one of the very few railways in Nepal, running to Jaynagar across the border in India. Even if you don’t take the train, the old Janakpurdham station is a fun stop for photos.',
+      {
+        type: 'image',
+        src: photo('ride-janakpur-tracks'),
+        alt: 'Sandesh standing on a railway track with his arms open on a misty morning',
+        caption: 'Janakpurdham station. Check for trains first!',
+      },
+
+      { type: 'heading', text: 'Afternoon: Dhanushadham' },
+      'Dhanushadham is about 20 km north of Janakpur. It is believed to be where a piece of Lord Shiva’s bow fell when Lord Ram broke it at Sita’s swayamvara. Buses go there from Janakpur, or you can ride.',
+      {
+        type: 'note',
+        label: 'Riding east from here?',
+        text: 'On the way back towards Itahari, stop at Koshi Tappu Wildlife Reserve for the evening. We saw a nilgai there just before sunset.',
+      },
+      { type: 'link', to: '/blogs/itahari-to-lumbini-chitwan-janakpur-ride', text: 'Read the full ride through Janakpur' },
+    ],
+  },
+  {
+    slug: 'kanchenjunga-south-packing-list',
+    title: 'What to pack for Kanchenjunga South Base Camp',
+    date: '2026-12-13',
+    topic: 'Guides',
+    readTime: '3 min read',
+    excerpt:
+      'Cold mornings at Oktang, a full day of rain and arrivals after dark. Here is what we actually needed on the trail.',
+    image: kanchenjungaTrailRest,
+    imageAlt: 'Sandesh lying on the grass beside the trail with his backpack and trekking poles',
+    body: [
+      'Our nine days to Oktang View Point and back had a bit of everything: long walking days, freezing mornings, one very rainy day, and more than one arrival after dark. This list comes from that trip.',
+      {
+        type: 'note',
+        label: 'Permits first',
+        text: 'Kanchenjunga is a restricted area. The permit rules are different for Nepali and foreign trekkers, and they changed in 2026. Check the latest rules with a registered trekking agency before you go.',
+      },
+
+      { type: 'heading', text: 'Clothes' },
+      {
+        type: 'list',
+        items: [
+          'A warm down jacket. Oktang is cold even on a sunny day.',
+          'A rain jacket and a rain cover for your bag. Our Thursday walk back was rain all day.',
+          'Base layers, a fleece, warm gloves and a woolly hat.',
+          'Good trekking shoes that are already broken in, plus light sandals for the evenings.',
+          'A sun hat and sunglasses. The sun is strong up high.',
+        ],
+      },
+
+      { type: 'heading', text: 'On the trail' },
+      {
+        type: 'list',
+        items: [
+          'A headlamp. We reached Yampudin and Cheram after dark.',
+          'Trekking poles. Your knees will need them on the way down.',
+          'A water bottle and a way to clean water, like purification tablets.',
+          'Snacks for the long days: nuts, dry fruit, chocolate.',
+          'A small first aid kit, with blister plasters and your own medicines.',
+        ],
+      },
+
+      { type: 'heading', text: 'Other things' },
+      {
+        type: 'list',
+        items: [
+          'Enough cash. Don’t count on finding an ATM once you leave the towns.',
+          'A power bank. Charging can be limited in the higher villages.',
+          'Toothbrush and basic toiletries. (Brushing next to a mountain river is a highlight, trust me.)',
+          'A phone or camera with space for timelapses. You will want them.',
+        ],
+      },
+      {
+        type: 'image',
+        src: photo('kanchenjunga-river-brush'),
+        alt: 'A hand holding a toothbrush and toothpaste in front of a rushing river',
+        caption: 'Best bathroom view ever.',
+      },
+      { type: 'link', to: '/blogs/kanchenjunga-south-base-camp-trek-itinerary', text: 'See our day-by-day itinerary' },
     ],
   },
   {
@@ -620,69 +899,87 @@ export const posts = [
     slug: 'best-places-to-hike-around-jhapa',
     title: 'Best places to hike around Jhapa',
     date: '2026-12-12',
-    topic: 'Travel',
+    topic: 'Guides',
     readTime: '5 min read',
     excerpt:
-      'Hilltops, tea gardens and sunrise points you can reach from Birtamod and still be home by evening.',
+      'Forest trails, tea gardens, a sacred lake and a sunrise hill. Six easy-to-plan hikes you can start from Birtamod.',
     image: rhododendronHills,
     imageAlt: 'Red rhododendrons in bloom in a green forest, with a cloudy hill behind',
     body: [
-      'People think Jhapa is only flat Terai. But drive less than an hour from Birtamod and the hills start. Here are some of the best day hikes nearby. Start early, carry water, and you will be back home by evening.',
-      { type: 'heading', text: '1. Jhandi Danda, near Surunga' },
+      'People think Jhapa is only flat Terai. But ride north for an hour and the road starts to climb into Ilam. Within a day you can be walking through forest, tea gardens or up to a hilltop with the whole plain below you.',
+      'Here are my picks, from the easiest to the ones worth an overnight stay. I have kept the details simple: where it is, what it is good for, and one thing to know before you go.',
+      {
+        type: 'note',
+        label: 'Best time',
+        text: 'October to March gives the clearest skies and the best chance of seeing the snow peaks. In the monsoon, trails get slippery and leeches come out, so carry salt and good shoes.',
+      },
+
+      { type: 'heading', text: '1. Jamunkhadi, near Surunga' },
       {
         type: 'facts',
         items: [
-          { label: 'From Birtamod', value: 'about 11 km' },
-          { label: 'Good for', value: 'an easy first hike' },
+          { label: 'Where', value: 'About 2 km from Surunga Bazar' },
+          { label: 'Good for', value: 'An easy, flat walk and birds' },
         ],
       },
-      'Take the road to Surunga Bazar and turn right at the Surunga traffic point towards the Sukedangi Dhanuskoti picnic spot. About 3 km later, park near Chandrama Cottage and walk up.',
-      'The trail goes through thick forest full of birds. At the top there are prayer flags, a big tree swing and a tiny shop selling chatpate. On a clear day you can see Birtamod on one side and Damak on the other.',
-      { type: 'heading', text: '2. Mainachuli, near Dudhe' },
+      'Not a mountain, but a great warm-up. Jamunkhadi is a community-run wetland and forest close to the highway. Walk the trails, cross the suspension bridge and look for birds around the ponds. Go early in the morning, when it is quiet and cool.',
+
+      { type: 'heading', text: '2. Karsong Trail and Google Point, Hans Pokhari' },
       {
         type: 'facts',
         items: [
-          { label: 'From Birtamod', value: 'about 19 km west' },
-          { label: 'Hike', value: 'about 2 hours uphill' },
+          { label: 'Where', value: 'Hans Pokhari, near Harkate on the Mechi Highway' },
+          { label: 'Good for', value: 'Sunrise, sunset and camping' },
         ],
       },
-      'Drive west to Dudhe Bazar and turn right at the police check post towards the Chure hills. Leave the bike or car near the last house and start climbing.',
-      'On the way there is a small pond with lotus flowers. From the top you get a wide view of the Terai plains, and on a clear morning you can see Kanchenjunga.',
-      { type: 'heading', text: '3. Salakpur, Ilam' },
+      'This is the most popular short hike near Birtamod, and for good reason. A forest trail leads up to Google Point, where the plains spread out below you like a map on your phone. Come for sunrise or sunset. On weekends people camp here with a bonfire.',
+
+      { type: 'heading', text: '3. Google Point to Jhandidanda, Ilam' },
       {
         type: 'facts',
         items: [
-          { label: 'From Birtamod', value: 'about 32 km' },
-          { label: 'Hike', value: 'about 45 minutes' },
+          { label: 'Where', value: 'Rong, Ilam — about 17 km north of Kakarbhitta' },
+          { label: 'Good for', value: 'A full day on the ridge' },
         ],
       },
-      'Drive towards Itabhatta, then turn left towards Ninda Siran and join the Bahundangi–Salakpur–Shri Antu trail. It is cooler up here than in the Terai.',
-      'The short walk passes tea gardens and forest. From the top you can see the Mechi River and across into India. There are homestays too, so you can stay the night and walk up to Gurdhum Danda for sunrise.',
-      { type: 'heading', text: '4. Google Point and the Karsong Trail' },
+      'Want something longer? From the Karsong Trail you can keep walking along the ridge through Google Point, Dewangadhi, Giddebhir, Daile and Hallane to Jhandidanda. It takes a full day. There are homestays around Dhaje Bhanjyang if you want to break the walk and stay the night.',
+
+      { type: 'heading', text: '4. Kanyam tea gardens, Ilam' },
       {
         type: 'facts',
         items: [
-          { label: 'From Birtamod', value: 'about 40 km' },
-          { label: 'Hike', value: 'about 45 minutes' },
+          { label: 'Where', value: 'On the Mechi Highway, via Charali' },
+          { label: 'Good for', value: 'A slow walk and cool air' },
         ],
       },
-      'Drive to Harkate, Hans Pokhari, and start from the Karsong Trail gate. The name comes from the view: the plains spread out below you like a map on your phone.',
-      'It is one of the best sunrise and sunset spots near Birtamod, and people camp here with a bonfire on weekends.',
-      { type: 'heading', text: '5. Kanyam, Ilam' },
+      'Not a hard hike, but one of the nicest walks in the east. Kanyam is all rolling green tea rows, and it stays cool even when Jhapa is boiling. Walk the paths between the bushes, then have a cup of local tea at the top. On clear days the snow peaks show up on the horizon.',
+
+      { type: 'heading', text: '5. Mai Pokhari, Ilam' },
       {
         type: 'facts',
         items: [
-          { label: 'From Charali', value: 'about 30 km' },
-          { label: 'Good for', value: 'tea gardens and cool air' },
+          { label: 'Altitude', value: 'About 2,100 m' },
+          { label: 'Good for', value: 'Forest, a sacred lake and quiet' },
         ],
       },
-      'Not a hard hike, but a lovely place to walk. Kanyam is all rolling tea gardens and stays cool even when Jhapa is boiling. On clear days the snow peaks show up on the horizon.',
+      'Mai Pokhari is a sacred lake with nine corners, in a thick forest about 13 to 18 km from Ilam Bazar. It is holy for Hindus, Buddhists and Kirats, and it has been a protected Ramsar wetland since 2008. Walk around the lake slowly, and keep your voice down.',
+
+      { type: 'heading', text: '6. Antu Danda (Shree Antu), Ilam' },
+      {
+        type: 'facts',
+        items: [
+          { label: 'Altitude', value: 'About 2,328 m' },
+          { label: 'Good for', value: 'Sunrise over the Himalayas' },
+        ],
+      },
+      'This one needs an overnight stay, and it is worth it. Antu Danda is about 13 km from Fikkal. Sleep nearby and climb to the top before dawn. When the sun comes up, the Himalayas light up in front of you, and on the other side you can see the plains far below.',
+
       {
         type: 'note',
         label: 'Before you go',
-        text: 'Trails change with the seasons and the monsoon. Ask locals about the path, start early, and carry water and a rain jacket.',
+        text: 'Start early, carry water and a rain jacket, and tell someone where you are going. Trails change after the monsoon, so ask the locals about the path before you start.',
       },
-      'Directions and distances for the first four hikes come from Trek 8586’s guide to hiking around Birtamod. I will keep adding my own notes here as I walk each trail.',
+      'I first got the idea for this list from Trek 8586’s guide to hiking around Birtamod. The details here come from my own reading of local news and travel guides. I will keep adding my own notes and photos as I walk each trail.',
     ],
   },
   {
