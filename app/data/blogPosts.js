@@ -37,6 +37,7 @@ export const posts = [
     body: [
       'I went to Kanchenjunga South Base Camp, and this was my itinerary and everything, lol.',
       'I am sharing my actual journey and timings for anyone who wants to explore this route. Still, it is better to talk to a trekking guide for an itinerary that works for you.',
+      { type: 'link', to: '/blogs/two-friends-one-plan-seven-brothers', text: 'Read the story behind this trip: two friends, seven brothers' },
       {
         type: 'note',
         text: 'Kanchenjunga is a restricted area. You need special trekking permits and a licensed guide, so check the latest rules with a trekking agency before you plan.',
@@ -191,6 +192,294 @@ export const posts = [
           'Time to say goodbye and head back to our homes, with tired legs, happy hearts and memories for a lifetime.',
         ],
       },
+    ],
+  },
+  {
+    slug: 'itahari-to-lumbini-chitwan-janakpur-ride',
+    title: 'Itahari to Lumbini and back: the ride we never planned',
+    date: '2026-12-13',
+    topic: 'Travel',
+    readTime: '6 min read',
+    excerpt:
+      'Our work was in Hetauda. Somehow it turned into four days on the bike: Lumbini, Chitwan, Janakpur, Dhanushadham and Koshi Tappu.',
+    image: photo('ride-mayadevi-meditate'),
+    imageAlt: 'A silhouette of Sandesh meditating between two trees, with the white Maya Devi Temple behind',
+    body: [
+      'Lumbini was planned all of a sudden. Our actual work was in Hetauda, but neither of us had ever been to Lumbini, so we said: why not?',
+      'We had planned to see a lot more places. But the bike was not in its best condition, so we kept the trip short and headed home earlier than we wanted. Here is how it went.',
+      {
+        type: 'facts',
+        items: [
+          { label: 'Route', value: 'Itahari → Lumbini → Sauraha → Janakpur → Koshi Tappu → home' },
+          { label: 'Days on the bike', value: '4' },
+          { label: 'Best surprise', value: 'Koshi Tappu at sunset' },
+          { label: 'Road', value: 'Mostly the Mahendra (East–West) Highway' },
+        ],
+      },
+
+      {
+        type: 'day',
+        day: 'The night before · Wednesday',
+        title: 'Moving to Itahari',
+        after: [
+          'We moved to Itahari the night before, so we could start early and reach Lumbini in one day.',
+        ],
+      },
+      {
+        type: 'day',
+        day: 'Day 1 · Thursday',
+        title: 'Itahari to Lumbini, in one go',
+        stops: [
+          { time: '', text: 'Left Itahari early and rode west on the Mahendra Highway.' },
+          { time: '3:54 PM', text: 'Stopped at the Mahendra Highway Mid Point in Nawalpur.' },
+          { time: '5:46 PM', text: 'Reached the Lumbini Gate.' },
+        ],
+        after: [
+          'The Mid Point sign says 514 km on both sides. It marks the exact middle of the East–West Highway, 514 km from the Mechi Bridge in the east and 514 km from Gaddachauki in the west. The town around it is even named after it: Madhyabindu, which means “the middle point”.',
+        ],
+      },
+      {
+        type: 'gallery',
+        images: [
+          {
+            src: photo('ride-mahendra-midpoint'),
+            alt: 'The Mahendra Highway Mid Point monument, with 514 written on both sides of the arrow',
+            caption: '3:54 PM. Halfway across Nepal: 514 km either way.',
+          },
+          {
+            src: photo('ride-lumbini-gate'),
+            alt: 'The Lumbini Gate lit up in green and gold at night',
+            caption: '5:46 PM. Lumbini Gate, just as the lights came on.',
+          },
+        ],
+      },
+
+      {
+        type: 'day',
+        day: 'Day 2 · Friday',
+        title: 'Lumbini, then back to Sauraha',
+        after: [
+          'We started early at the Sacred Garden. It was misty and quiet, and the Maya Devi Temple looked white against the grey sky.',
+          'This is the place where Lord Buddha was born. The proof is the Ashoka Pillar, which carries an inscription from Emperor Ashoka about his visit to the Buddha’s birthplace. Lumbini has been a UNESCO World Heritage Site since 1997.',
+          'I sat under a tree in front of the temple for a while. No phone, no plan, just breathing.',
+        ],
+      },
+      {
+        type: 'gallery',
+        images: [
+          {
+            src: photo('ride-mayadevi-friends'),
+            alt: 'Sandesh in a Dhaka topi standing barefoot with a friend in front of the Maya Devi Temple',
+            caption: 'Barefoot in front of the Maya Devi Temple.',
+          },
+          {
+            src: photo('ride-lumbini-sign-sunrise'),
+            alt: 'A big LUMBINI sign on a brick wall with a pale sun in a hazy sky',
+            caption: 'A soft morning sun over Lumbini.',
+          },
+        ],
+      },
+      'After Lumbini we rode back east towards Chitwan. On the way, we stopped at an amazing temple near Chitwan. By then it was already dark, and the golden chariot in front of the temple was glowing under the lights.',
+      {
+        type: 'image',
+        src: photo('ride-chitwan-chariot-temple'),
+        focus: 'bottom',
+        alt: 'A golden chariot statue lit up at night, with a tall temple behind it',
+        caption: 'Around 6:49 PM. A temple near Chitwan that made us stop the bike.',
+      },
+      'We stayed the night in Sauraha.',
+
+      {
+        type: 'day',
+        day: 'Day 3 · Saturday',
+        title: 'Sauraha to Janakpur',
+        after: [
+          'In the morning we walked along the Budhi Rapti river in Sauraha. The water was so still that the trees looked like they were standing upside down in it.',
+          'We also saw a rhino in the grass. And yes, I was looking the wrong way in the photo.',
+        ],
+      },
+      {
+        type: 'gallery',
+        images: [
+          {
+            src: photo('ride-sauraha-canoe'),
+            alt: 'Sandesh in a hat sitting at the end of a long wooden canoe on a calm river',
+            caption: 'A quiet canoe on the Budhi Rapti.',
+          },
+          {
+            src: rhinoJungle,
+            alt: 'Sandesh looking up in a forest while a rhino grazes in the grass behind him',
+            caption: 'Look behind me. That is a rhino.',
+          },
+        ],
+      },
+      'Then we got back on the bike and rode all the way to Janakpur, where we stayed the night.',
+
+      {
+        type: 'day',
+        day: 'Day 4 · Sunday',
+        title: 'Janakpur, Dhanushadham, Koshi Tappu and home',
+        after: [
+          'We started at Janaki Mandir, the temple of Sita. It was built in 1910 by Queen Vrisha Bhanu of Tikamgarh. People also call it the Nau Lakha Mandir, because it is said to have cost nine lakh to build.',
+        ],
+      },
+      {
+        type: 'image',
+        src: photo('ride-janaki-mandir'),
+        alt: 'The white, many-domed Janaki Mandir with visitors in the courtyard',
+        caption: 'Janaki Mandir in the morning.',
+      },
+      'We also walked to the Janakpurdham railway station and stood on the tracks for a photo. (The train was nowhere close, don’t worry.)',
+      {
+        type: 'image',
+        src: photo('ride-janakpur-tracks'),
+        alt: 'Sandesh standing on a railway track with his arms open on a misty morning',
+        caption: 'Janakpurdham station.',
+      },
+      'Next was Dhanushadham. It is believed to be the place where a piece of Lord Shiva’s bow fell when Lord Ram broke it at Sita’s swayamvara.',
+      {
+        type: 'image',
+        src: photo('ride-dhanushadham-gate'),
+        focus: 'bottom',
+        alt: 'Sandesh with the motorbike in front of the Dhanushadham gate, with statues of Ram and Sita on top',
+        caption: 'At the Dhanushadham gate.',
+      },
+      'On the way home we made one last stop at Koshi Tappu Wildlife Reserve. It was set up in 1976 to protect the last wild water buffalo (arna) in Nepal, and it became Nepal’s first Ramsar wetland in 1987. Close to 500 kinds of birds have been seen here.',
+      'We did not see an arna, but a nilgai stood still and posed for us like a model.',
+      {
+        type: 'gallery',
+        images: [
+          {
+            src: photo('ride-koshi-nilgai'),
+            alt: 'A brown nilgai standing in green ferns, looking straight at the camera',
+            caption: '4:42 PM. Posing, Koshi Tappu style.',
+          },
+          {
+            src: photo('ride-koshi-river-bike'),
+            alt: 'Sandesh sitting on a black motorbike, looking out over the wide misty Koshi river',
+            caption: '5:12 PM. One last look at the Koshi. Thank you!',
+          },
+        ],
+      },
+      'And then, finally, home. Tired, a little dusty, and already thinking about the places we skipped.',
+
+      { type: 'heading', text: 'What this ride taught me' },
+      'A long ride teaches you a lot about the bike and about yourself. The short version: check your bike, wear proper gear, avoid riding at night, take breaks, and leave early instead of riding fast. I wrote all of it down properly here:',
+      { type: 'link', to: '/blogs/long-ride-tips-before-you-go', text: 'My long ride tips, before you go' },
+    ],
+  },
+  {
+    slug: 'long-ride-tips-before-you-go',
+    title: 'Long ride tips I learned on the road',
+    date: '2026-12-13',
+    topic: 'Travel',
+    readTime: '5 min read',
+    excerpt:
+      'Check the bike, wear the right gear, skip night riding and leave early. Simple rules that make a long ride safe and actually fun.',
+    image: photo('ride-janakpur-bike'),
+    imageAlt: 'Sandesh in a helmet and riding jacket sitting on a black motorbike by the road in Janakpur',
+    body: [
+      'After riding from Itahari to Lumbini, Chitwan, Janakpur and back, here are the things I would tell any friend before a long ride. Some I learned the easy way. Some, not so easy.',
+
+      { type: 'heading', text: '1. Check your bike before every ride' },
+      'Not just before the trip. Before every ride. Our own trip got cut short because of the bike’s condition, so I take this one seriously now.',
+      'A simple way to remember it is T-CLOCS, a check used by motorcycle safety trainers. It takes only a few minutes:',
+      {
+        type: 'list',
+        items: [
+          'T — Tyres and wheels: air pressure, cuts, worn tread, spokes.',
+          'C — Controls: brakes, clutch, throttle and cables move smoothly.',
+          'L — Lights: headlight, brake light, indicators and horn.',
+          'O — Oil and fluids: engine oil, brake fluid, and look for leaks.',
+          'C — Chassis: chain tension and oil, suspension, loose bolts.',
+          'S — Stands: side stand and main stand spring back properly.',
+        ],
+      },
+
+      { type: 'heading', text: '2. Invest in proper riding gear' },
+      'Good gear is not for style. It is what stands between you and the road.',
+      {
+        type: 'list',
+        items: [
+          'Helmet: spend the most here. Get one with a good, clear visor, and as lightweight as possible. Your neck will thank you after 8 hours.',
+          'Gloves: your hands are the first thing to hit the ground in a fall.',
+          'Knee pads, and a riding jacket if you can.',
+          'Glasses: polarized for bright sunlight. At night, clear or blue-cut glasses are optional, but never wear dark glasses or a tinted visor after sunset.',
+        ],
+      },
+
+      { type: 'heading', text: '3. Try not to ride at night' },
+      'At night you see less, and others see you less. Potholes, animals and unlit vehicles all appear late. Plan your day so you reach your stop before dark.',
+      'If you have to ride at night, slow down and keep a much bigger gap to the vehicle in front. Safety manuals suggest at least four seconds.',
+
+      { type: 'heading', text: '4. Don’t ride long, exhausting hours' },
+      'Tiredness creeps up quietly. Road safety guides suggest a break about every two hours, or every 100 km. Get off the bike, stretch, and have a water break or a tea and coffee break.',
+      'Drink water even if you are not thirsty. Dehydration is one of the quickest ways to get tired on a bike. Eat light snacks instead of a heavy meal before riding.',
+      'Watch for the warning signs: drifting in your lane, missing a turn or a sign, or feeling restless and irritated. If you notice them, pull over and rest.',
+      'And enjoy the ride. Visit places along the way. Even a short ride with good stops is better than a long one where you see nothing.',
+
+      { type: 'heading', text: '5. Leave early, don’t ride fast' },
+      {
+        type: 'note',
+        label: 'Remember',
+        text: 'You reach faster when you leave the place earlier, not by riding very fast. Riding fast is unsafe.',
+      },
+      'This is exactly why we moved to Itahari the night before our Lumbini ride. An early start meant we could reach Lumbini in one day without rushing.',
+
+      { type: 'heading', text: '6. When you ride, only ride' },
+      'No phone, no music so loud you can’t hear a horn, no taking photos while moving. Stop the bike, then take the photo. The view will still be there.',
+
+      {
+        type: 'note',
+        label: 'Sources',
+        text: 'The T-CLOCS check comes from the Motorcycle Safety Foundation. The break and night riding advice comes from the New Zealand road code for riders and the Georgia motorcycle rider manual. The rest is from my own rides.',
+      },
+      { type: 'link', to: '/blogs/itahari-to-lumbini-chitwan-janakpur-ride', text: 'Read the ride that taught me these' },
+    ],
+  },
+  {
+    slug: 'two-friends-one-plan-seven-brothers',
+    title: 'Two friends, one plan, and seven brothers',
+    date: '2026-12-13',
+    topic: 'Stories',
+    readTime: '3 min read',
+    excerpt:
+      'A trip to Kanchenjunga South Base Camp planned by two friends turned into an adventure with seven brothers.',
+    image: photo('kanchenjunga-trail-wednesday'),
+    imageAlt: 'A trekker with a big backpack on a rocky trail, a snowy peak far behind',
+    body: [
+      'Two friends, one plan, and a journey we never expected! 🏔️❤️',
+      'It all started with a simple plan between me and my friend. We headed from Birtamod towards Phidim, then continued our journey to Yampudin. Somewhere along the way, we met five more brothers who were heading to the same destination. What started with just two of us slowly turned into a group of seven.',
+      'From Yampudin to Dhupee Danda, Amjeekhola, New Jhoreni, Torongden and Cheram, every day came with a new experience. We pushed ourselves through long trails, enjoyed local food, faced unpredictable weather and finally made our way to Yalung and Oktang View Point.',
+      {
+        type: 'image',
+        src: kanchenjungaPointing,
+        alt: 'Sandesh in a blue down jacket pointing at the snowy Kanchenjunga range from Oktang',
+        caption: 'Oktang View Point. We made it.',
+      },
+      'The weather didn’t always go as planned, and sometimes we had to change our plans. But that’s part of the adventure, right? We walked, laughed, explored and captured as many beautiful moments as we could.',
+      'On our way back, we returned through New Jhoreni, Amjeekhola and Dhupee Danda before finally reaching Yampudin. Instead of rushing straight back home, we took a day to rest and explore Yampudin.',
+      'We photographed beautiful flowers and scenery, captured timelapses, explored the village, and even came across a house that was more than 80 years old. We also shared good moments with friends from different countries, enjoyed some local homemade products, did a little workout, and had plenty of fun together.',
+      {
+        type: 'gallery',
+        images: [
+          {
+            src: photo('kanchenjunga-old-house'),
+            alt: 'Sandesh in a Dhaka topi climbing a wooden ladder on an old white house',
+            caption: 'The house that is more than 80 years old.',
+          },
+          {
+            src: photo('kanchenjunga-tea-ramjer'),
+            alt: 'A hand holding a steel cup of tea with snowy mountains behind',
+            caption: 'Tea with a view, on the way up.',
+          },
+        ],
+      },
+      'And finally, on Saturday, it was time to head back home. A little tired, but with a camera full of pictures, a heart full of memories, and so many stories to tell.',
+      'Funny how a trip planned by just two friends turned into an adventure with seven brothers. We came for the mountains, but the people and the little moments along the way made it even more special.',
+      'Some journeys end, but the memories stay. ❤️',
+      'Until next time, brothers! 🏔️',
+      { type: 'link', to: '/blogs/kanchenjunga-south-base-camp-trek-itinerary', text: 'See the full day-by-day itinerary with times' },
     ],
   },
   {

@@ -64,6 +64,18 @@ useSeoMeta({
             <span class="font-bold">{{ block.label || 'Good to know' }}:</span> {{ block.text }}
           </p>
 
+          <!-- Link to another story -->
+          <p v-else-if="block.type === 'link'">
+            <NuxtLink :to="block.to" class="inline-flex items-center gap-2 font-semibold underline underline-offset-4 hover:no-underline">
+              {{ block.text }} <ArrowRight :size="16" />
+            </NuxtLink>
+          </p>
+
+          <!-- Short list, e.g. tips or a checklist -->
+          <ul v-else-if="block.type === 'list'" class="list-disc pl-6 space-y-2">
+            <li v-for="item in block.items" :key="item">{{ item }}</li>
+          </ul>
+
           <!-- Short facts, e.g. drive time, difficulty -->
           <dl v-else-if="block.type === 'facts'" class="grid sm:grid-cols-2 gap-x-6 gap-y-2 text-base border-y border-stone-800/30 py-4">
             <div v-for="fact in block.items" :key="fact.label" class="flex gap-2">
@@ -74,7 +86,13 @@ useSeoMeta({
 
           <!-- Photo with caption -->
           <figure v-else-if="block.type === 'image'" class="py-2">
-            <img :src="block.src" :alt="block.alt" loading="lazy" class="w-full aspect-[4/5] sm:aspect-[4/3] object-cover border border-stone-800" />
+            <img
+              :src="block.src"
+              :alt="block.alt"
+              loading="lazy"
+              class="w-full aspect-[4/5] sm:aspect-[4/3] object-cover border border-stone-800"
+              :class="{ 'object-bottom': block.focus === 'bottom' }"
+            />
             <figcaption v-if="block.caption" class="text-sm text-stone-600 mt-2">{{ block.caption }}</figcaption>
           </figure>
 
