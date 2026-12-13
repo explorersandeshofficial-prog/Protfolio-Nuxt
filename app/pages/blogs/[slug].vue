@@ -50,7 +50,48 @@ useSeoMeta({
       />
 
       <div class="mt-10 space-y-6 text-lg leading-relaxed text-stone-800">
-        <p v-for="(paragraph, index) in post.body" :key="index">{{ paragraph }}</p>
+        <template v-for="(block, index) in post.body" :key="index">
+          <!-- Plain paragraph -->
+          <p v-if="typeof block === 'string'">{{ block }}</p>
+
+          <!-- Section heading -->
+          <h2 v-else-if="block.type === 'heading'" class="font-serif text-2xl md:text-3xl font-bold text-stone-900 pt-6">
+            {{ block.text }}
+          </h2>
+
+          <!-- Highlighted note -->
+          <p v-else-if="block.type === 'note'" class="border border-stone-800 bg-[#E5E0D8] p-5 text-base">
+            <span class="font-bold">{{ block.label || 'Good to know' }}:</span> {{ block.text }}
+          </p>
+
+          <!-- Short facts, e.g. drive time, difficulty -->
+          <dl v-else-if="block.type === 'facts'" class="grid sm:grid-cols-2 gap-x-6 gap-y-2 text-base border-y border-stone-800/30 py-4">
+            <div v-for="fact in block.items" :key="fact.label" class="flex gap-2">
+              <dt class="font-semibold text-stone-900 shrink-0">{{ fact.label }}:</dt>
+              <dd class="text-stone-700">{{ fact.value }}</dd>
+            </div>
+          </dl>
+
+          <!-- Photo with caption -->
+          <figure v-else-if="block.type === 'image'" class="py-2">
+            <img :src="block.src" :alt="block.alt" loading="lazy" class="w-full aspect-[4/5] sm:aspect-[4/3] object-cover border border-stone-800" />
+            <figcaption v-if="block.caption" class="text-sm text-stone-600 mt-2">{{ block.caption }}</figcaption>
+          </figure>
+
+          <!-- One day of an itinerary -->
+          <section v-else-if="block.type === 'day'" class="pt-4">
+            <p class="text-sm font-semibold uppercase tracking-widest text-stone-600">{{ block.day }}</p>
+            <h3 class="font-serif text-2xl font-bold text-stone-900 mt-1">{{ block.title }}</h3>
+            <p v-if="block.intro" class="mt-3">{{ block.intro }}</p>
+            <ol v-if="block.stops?.length" class="mt-4 ml-1 border-l border-stone-800/40">
+              <li v-for="stop in block.stops" :key="stop.text" class="relative pl-6 pb-4 last:pb-0">
+                <span class="absolute -left-[5px] top-2.5 w-2.5 h-2.5 rounded-full bg-stone-900" />
+                <span v-if="stop.time" class="font-semibold text-stone-900 tabular-nums">{{ stop.time }} — </span>{{ stop.text }}
+              </li>
+            </ol>
+            <p v-for="line in block.after" :key="line" class="mt-4">{{ line }}</p>
+          </section>
+        </template>
       </div>
 
       <p class="mt-12 font-serif text-lg italic text-stone-600">— Sandesh</p>
