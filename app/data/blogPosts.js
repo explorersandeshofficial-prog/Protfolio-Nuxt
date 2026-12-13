@@ -292,9 +292,11 @@ export const posts = [
     title: 'Kora 2025 and 2026: riding for a cause',
     date: '2026-12-14',
     topic: 'Stories',
-    readTime: '3 min read',
+    readTime: '4 min read',
     excerpt:
       'Every July, thousands of people across Nepal get on their bikes for Kora. I rode it in 2025 and again in 2026. Here is what Kora is and why I keep going back.',
+    image: photo('kora25-start-group'),
+    imageAlt: 'A big crowd of Jhapa Kora riders in red jerseys and helmets, with the Nepal flag and a Jhapa Kora flag, ready to start',
     body: [
       'Kora is a cycling challenge that happens every year on the third Saturday of July. You ride, and the kilometres you ride help raise money for a cause. I rode it in 2025, and I was back again in 2026.',
 
@@ -319,10 +321,29 @@ export const posts = [
 
       { type: 'heading', text: 'Kora 2025' },
       'Kora 2025 was on 19 July, and I was one of the riders. That year the money went to solar home systems for the Danuwar community near Melamchi Bazaar in Sindhupalchowk, so families there could have light at home.',
+      {
+        type: 'image',
+        src: photo('kora25-day-before'),
+        alt: 'Sandesh sitting on a bench in a red Kora 25 jersey with #JHAPAKORA on it',
+        caption: '18 July 2025, the day before the ride. Jersey already on.',
+      },
+      'On ride morning the whole Jhapa Kora crowd gathered in red, with the Nepal flag and the Jhapa Kora flag up high. So many kids were there too, in their little helmets.',
+      {
+        type: 'image',
+        src: photo('kora25-jersey-medal'),
+        alt: 'A red Kora 25 jersey laid out with a matching buff, a badge and a medal',
+        caption: 'Evening of 19 July 2025. Jersey, buff, badge and medal.',
+      },
 
       { type: 'heading', text: 'Jhapa Kora 2026' },
       'On 18 July 2026 I was back for #JhapaKora26. We got our red Kora 26 jerseys with JHAPA KORA on them, and there were riders of every age, kids included, in their helmets.',
       'At the finish we got our medals and took a big group photo, everyone with fists and fingers up in the air. That photo says it all.',
+      {
+        type: 'image',
+        src: photo('kora26-finisher-medal'),
+        alt: 'A hand holding a gold Kora 26 Finisher medal on a red ribbon, with bicycles behind',
+        caption: '18 July 2026. Kora 26, finisher.',
+      },
       'This year the money went to Project Edukick in Sarlahi. It helps 400 children stay in school, away from child labour and early marriage.',
       'And across Nepal, Kora 26 was the biggest one so far:',
       {
