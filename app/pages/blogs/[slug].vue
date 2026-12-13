@@ -78,6 +78,20 @@ useSeoMeta({
             <figcaption v-if="block.caption" class="text-sm text-stone-600 mt-2">{{ block.caption }}</figcaption>
           </figure>
 
+          <!-- Two-column photo grid -->
+          <div v-else-if="block.type === 'gallery'" class="grid grid-cols-2 gap-3 py-2">
+            <figure v-for="photo in block.images" :key="photo.alt" :class="{ 'col-span-2': photo.wide }">
+              <img
+                :src="photo.src"
+                :alt="photo.alt"
+                loading="lazy"
+                class="w-full object-cover border border-stone-800"
+                :class="photo.wide ? 'aspect-[16/10]' : 'aspect-[3/4]'"
+              />
+              <figcaption v-if="photo.caption" class="text-sm leading-snug text-stone-600 mt-2">{{ photo.caption }}</figcaption>
+            </figure>
+          </div>
+
           <!-- One day of an itinerary -->
           <section v-else-if="block.type === 'day'" class="pt-4">
             <p class="text-sm font-semibold uppercase tracking-widest text-stone-600">{{ block.day }}</p>

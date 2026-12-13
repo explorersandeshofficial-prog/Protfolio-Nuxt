@@ -12,6 +12,14 @@ import trailDog from '~/assests/images/web/blog/trail-dog.jpg'
 import rhinoJungle from '~/assests/images/web/blog/rhino-jungle.jpg'
 import restBeforeClimb from '~/assests/images/web/blog/rest-before-climb.jpg'
 
+// Any photo in app/assests/images/web/blog can be used with photo('file-name').
+const blogPhotos = import.meta.glob('../assests/images/web/blog/*.jpg', { eager: true, import: 'default' })
+function photo(name) {
+  const src = blogPhotos[`../assests/images/web/blog/${name}.jpg`]
+  if (!src) throw new Error(`Blog photo not found: ${name}.jpg`)
+  return src
+}
+
 export const topics = ['Travel', 'Stories', 'Tech']
 
 export const posts = [
@@ -20,7 +28,7 @@ export const posts = [
     title: 'My Kanchenjunga South trek: a day-by-day itinerary',
     date: '2026-12-13',
     topic: 'Travel',
-    readTime: '6 min read',
+    readTime: '7 min read',
     featured: true,
     excerpt:
       'Nine days from Birtamod to Oktang View Point and back — with the real times we left, arrived and stopped for tea along the way.',
@@ -50,6 +58,13 @@ export const posts = [
           { time: '11:00 AM', text: 'Left Phidim.' },
           { time: '7:09 PM', text: 'Reached Yampudin.' },
         ],
+        after: ['A long day in the jeep. We reached Yampudin after dark.'],
+      },
+      {
+        type: 'image',
+        src: photo('kanchenjunga-yampudin-sign'),
+        alt: 'A small Yampudin sign lit up by a torch at night',
+        caption: '7:09 PM. Hello, Yampudin.',
       },
       {
         type: 'day',
@@ -95,10 +110,19 @@ export const posts = [
         ],
       },
       {
-        type: 'image',
-        src: kanchenjungaLake,
-        alt: 'Sandesh with arms open beside a lake, with a sharp snowy peak behind',
-        caption: 'Tuesday, around 11 AM, on the way up towards Ramjer.',
+        type: 'gallery',
+        images: [
+          {
+            src: kanchenjungaLake,
+            alt: 'Sandesh with arms open beside a lake, with a sharp snowy peak behind',
+            caption: 'Around 11 AM, on the way up towards Ramjer.',
+          },
+          {
+            src: photo('kanchenjunga-tea-ramjer'),
+            alt: 'A hand holding a steel cup of tea with snowy mountains behind',
+            caption: '12:45 PM. Tea with a view near Ramjer.',
+          },
+        ],
       },
       {
         type: 'image',
@@ -116,6 +140,12 @@ export const posts = [
           { time: '', text: 'Kept walking towards New Jhoreni.' },
           { time: '~8:00 PM', text: 'Reached New Jhoreni.' },
         ],
+      },
+      {
+        type: 'image',
+        src: photo('kanchenjunga-trail-wednesday'),
+        alt: 'A trekker with a big backpack on a rocky trail, a snowy peak far behind',
+        caption: 'Wednesday morning, leaving Cheram under a clear blue sky.',
       },
       {
         type: 'day',
@@ -139,12 +169,161 @@ export const posts = [
         ],
       },
       {
+        type: 'gallery',
+        images: [
+          {
+            src: photo('kanchenjunga-river-brush'),
+            alt: 'A hand holding a toothbrush and toothpaste in front of a rushing river',
+            caption: 'Brushing by the river. Best bathroom view ever.',
+          },
+          {
+            src: photo('kanchenjunga-old-house'),
+            alt: 'Sandesh in a Dhaka topi climbing a wooden ladder on an old white house',
+            caption: 'At the old house in Yampudin, more than 80 years old.',
+          },
+        ],
+      },
+      {
         type: 'day',
         day: 'Day 9 · Saturday',
         title: 'Back home',
         after: [
           'Time to say goodbye and head back to our homes, with tired legs, happy hearts and memories for a lifetime.',
         ],
+      },
+    ],
+  },
+  {
+    slug: 'varanasi-to-pokhara-when-plans-change',
+    title: 'Varanasi to Pokhara: the trip that wrote its own script',
+    date: '2026-12-13',
+    topic: 'Travel',
+    readTime: '4 min read',
+    excerpt:
+      'Varanasi was never in the plan. Then Delhi got cancelled, Chitwan turned into Pokhara, and I rode a Classic 350 around a city I had never seen.',
+    image: photo('varanasi-ganga'),
+    imageAlt: 'Sandesh standing at the edge of the Ganga with his arms open',
+    body: [
+      'This trip was not in our plan at first. And look where we ended up: Varanasi.',
+      'Maybe, in the end, life follows the script written by destiny.',
+
+      { type: 'heading', text: 'Getting there' },
+      'The journey started at night, with a small cup of tea while we waited at Forbesganj. The next day we were on the train.',
+      {
+        type: 'gallery',
+        images: [
+          {
+            src: photo('varanasi-forbesganj-tea'),
+            alt: 'A hand holding a small cup of tea at night, with station lights behind',
+            caption: 'Waiting at Forbesganj.',
+          },
+          {
+            src: photo('varanasi-train'),
+            alt: 'A long red train with an open door, seen from the side of the tracks',
+            caption: 'On the train.',
+          },
+        ],
+      },
+
+      { type: 'heading', text: 'A day in Varanasi' },
+      'We followed the signs to the ghats. I even opened my laptop on the ghat steps and got some work done. Then it was time to step into the Ganga.',
+      {
+        type: 'gallery',
+        images: [
+          {
+            src: photo('varanasi-signboard'),
+            wide: true,
+            alt: 'A green road sign pointing to Kashi Vishwanath Temple and the ghats',
+            caption: 'This way to Kashi Vishwanath and the ghats.',
+          },
+          {
+            src: photo('varanasi-ghat-laptop'),
+            wide: true,
+            alt: 'Sandesh sitting on stone ghat steps, working on a laptop',
+            caption: 'Focus mode on, right on the ghat.',
+          },
+        ],
+      },
+      'In the evening we watched the Ganga Aarti with a huge crowd. Later we saw the burning ghat at night, a quiet reminder of the last truth of this mortal world.',
+      {
+        type: 'gallery',
+        images: [
+          {
+            src: photo('varanasi-aarti'),
+            wide: true,
+            alt: 'A crowd watching the evening Ganga Aarti under bright lights and smoke',
+            caption: 'And the Aarti begins…',
+          },
+          {
+            src: photo('varanasi-burning-ghat'),
+            wide: true,
+            alt: 'Fires glowing on the riverbank at night, reflected in the water',
+            caption: 'The last truth of this mortal world.',
+          },
+        ],
+      },
+      {
+        type: 'image',
+        src: photo('varanasi-golden-friend'),
+        alt: 'Sandesh and a friend taking a selfie with a man painted gold like a statue',
+        caption: 'Made a golden friend at the ghat.',
+      },
+
+      { type: 'heading', text: 'The plan changes (again)' },
+      'After Varanasi, we tried to plan a trip to Delhi. Unfortunately, that got cancelled too, all because of a power bank. So we came back to Nepal.',
+      'Chitwan was next on our list. But all of a sudden, we got on a bus to Pokhara instead.',
+      {
+        type: 'image',
+        src: photo('pokhara-nepali-smile'),
+        alt: 'Sandesh and a friend smiling in a selfie in a dark place lit by one lamp',
+        caption: 'Back to the Nepali smile.',
+      },
+
+      { type: 'heading', text: 'Pokhara on a Classic 350' },
+      'It was my first time in Pokhara. We rented a Royal Enfield Classic 350 and rode around all day: the big Shiva statue at Pumdikot, the Peace Pagoda, the lake, and Sarangkot for the evening.',
+      {
+        type: 'gallery',
+        images: [
+          {
+            src: photo('pokhara-pumdikot'),
+            wide: true,
+            alt: 'Sandesh standing on a viewing deck with a huge Shiva statue on the hill behind',
+            caption: 'The Shiva statue at Pumdikot.',
+          },
+          {
+            src: photo('pokhara-peace-pagoda'),
+            wide: true,
+            alt: 'A white stupa with a golden top on a hill under a blue sky',
+            caption: 'The World Peace Pagoda.',
+          },
+          {
+            src: photo('pokhara-paddle'),
+            alt: 'Sandesh in a life jacket paddling a board on a calm lake',
+            caption: 'Paddling on the lake.',
+          },
+          {
+            src: photo('pokhara-lake'),
+            alt: 'Sandesh standing by a calm lake with green hills reflected in it',
+            caption: 'Green hills in still water.',
+          },
+          {
+            src: photo('pokhara-sarangkot-evening'),
+            alt: 'Sandesh laughing on a terrace with a faint snowy mountain behind',
+            caption: 'Evening at Sarangkot.',
+          },
+          {
+            src: photo('pokhara-sarangkot-night'),
+            alt: 'The lights of Pokhara city at night, seen from high above',
+            caption: 'Night view from Sarangkot.',
+          },
+        ],
+      },
+      'We did not have much time, so we came back home the very next day.',
+
+      {
+        type: 'note',
+        label: 'Moral of the trip',
+        text: 'You can earn anywhere, at any time. Just adapt to the time and the place.',
       },
     ],
   },
