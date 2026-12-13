@@ -4,6 +4,8 @@ import { PencilRuler, Briefcase } from '@lucide/vue';
 useSeoMeta({
   title: 'Qualifications — Sandesh Sedai',
   description: 'Experience and education of Sandesh Sedai.',
+  ogTitle: 'Qualifications — Sandesh Sedai',
+  ogDescription: 'Experience and education of Sandesh Sedai.',
 })
 </script>
 <template>

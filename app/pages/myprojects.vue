@@ -2,6 +2,8 @@
 useSeoMeta({
   title: 'My Projects — Sandesh Sedai',
   description: 'Most recent work by Sandesh Sedai.',
+  ogTitle: 'My Projects — Sandesh Sedai',
+  ogDescription: 'Most recent work by Sandesh Sedai.',
 })
 </script>
 <template>
@@ -13,7 +15,7 @@ useSeoMeta({
  </div>
 
  <div class="m-5">
-   <img src="/images/pasalmanager.png" alt="Project 1" class="w-1/2 h-auto mx-auto my-4">
+   <img src="@/assests/images/web/pasalmanager.png" alt="PasalManager website design" width="1200" height="678" loading="lazy" class="w-1/2 h-auto mx-auto my-4">
  </div>
 
 <div class="flex justify-center">
@@ -31,7 +33,7 @@ useSeoMeta({
   
   <div>
 
-    <img src="/images/akar-icons--arrow-right.svg" alt="Project 2" class="w-5 h-5 ">
+    <img src="@/assests/icons/akar-icons--arrow-right.svg" alt="" class="w-5 h-5 ">
 
   </div>
 

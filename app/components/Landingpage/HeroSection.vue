@@ -39,7 +39,7 @@ import { Icon } from '@iconify/vue';
 
       <!-- Right Column: Image Frame -->
       <div class="w-full aspect-[4/4] overflow-hidden">
-        <img src="/images/20260429_181909.jpg" class="w-full h-full object-cover" alt="Sandesh Sedai" />
+        <img src="@/assests/images/web/20260429_181909.jpg" width="1600" height="1200" fetchpriority="high" class="w-full h-full object-cover" alt="Sandesh Sedai" />
       </div>
     </div>
 
