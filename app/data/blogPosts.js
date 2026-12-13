@@ -318,7 +318,7 @@ export const posts = [
       },
 
       { type: 'heading', text: 'Kora 2025' },
-      'In 2025 I rode Kora in Jhapa. Riding with so many people on the same day, all over Nepal, felt special. And knowing the money would go to light up homes in Sindhupalchowk made every kilometre feel worth it.',
+      'Kora 2025 was on 19 July, and I was one of the riders. That year the money went to solar home systems for the Danuwar community near Melamchi Bazaar in Sindhupalchowk, so families there could have light at home.',
 
       { type: 'heading', text: 'Jhapa Kora 2026' },
       'On 18 July 2026 I was back for #JhapaKora26. We got our red Kora 26 jerseys with JHAPA KORA on them, and there were riders of every age, kids included, in their helmets.',
