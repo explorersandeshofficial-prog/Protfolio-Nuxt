@@ -35,7 +35,7 @@ function backToTop() {
           <h2 id="footer-about" class="font-serif text-xl font-bold">Explorer Sandesh</h2>
         </div>
         <p class="text-stone-700 leading-relaxed mt-4">
-          I’m Sandesh Sedai from Birtamod, Jhapa. I write about treks, long rides and the
+          I’m Sandesh Sedai from Surunga, Jhapa. I write about treks, long rides and the
           places in between, plus a few things I learn while building for the web.
         </p>
         <div class="flex gap-4 mt-5">
