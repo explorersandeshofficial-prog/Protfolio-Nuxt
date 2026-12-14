@@ -199,9 +199,11 @@ export const posts = [
     title: 'Yelbong Adventure Fest: four days on the bike in Kalimpong',
     date: '2026-12-14',
     topic: 'Travel',
-    readTime: '4 min read',
+    readTime: '5 min read',
     excerpt:
       'Eleven of us from Jhapa Cycling Club rode from Birtamode into the hills of Kalimpong. Uphill climbs, a waterfall swim, paragliding and 100 km back home.',
+    image: photo('yelbong-riders-road'),
+    imageAlt: 'Three cyclists in white festival jerseys riding side by side on a road through the trees',
     body: [
       'In January 2026, eleven of us cyclists from Jhapa Cycling Club rode across the border to Yelbong. Yelbong is a beautiful village in Kalimpong District, West Bengal, India.',
       'We were there because the Yelbong Adventure Festival invited us. And what a festival it was: adventurous, artistic, sustainable and thoughtful.',
@@ -229,6 +231,27 @@ export const posts = [
         after: ['The pickup saved our legs for the climb. The climb still took everything we had left.'],
       },
       {
+        type: 'gallery',
+        images: [
+          {
+            src: photo('yelbong-climb-view'),
+            alt: 'A cyclist riding up a mountain road with the plains far below',
+            caption: 'Climbing up, with the plains far below.',
+          },
+          {
+            src: photo('yelbong-welcome-sign'),
+            alt: 'A white Welcome to Yelbong sign with a red arrow, in the forest',
+            caption: 'Made it. Welcome to Yelbong.',
+          },
+        ],
+      },
+      {
+        type: 'image',
+        src: photo('yelbong-fest-stage'),
+        alt: 'The cyclists in festival jerseys standing on stage with guests, under a big Yelbong Adventure Fest sign',
+        caption: 'On stage at the Yelbong Adventure Fest.',
+      },
+      {
         type: 'day',
         day: 'Day 2 · 10 January',
         title: 'Yelbong to Pemling, 27 km',
@@ -244,6 +267,27 @@ export const posts = [
         ],
       },
       {
+        type: 'image',
+        src: photo('pemling-hairpin-bend'),
+        alt: 'Two cyclists riding round a sharp hairpin bend on a mountain road',
+        caption: 'Hairpin bends on the way to Pemling.',
+      },
+      {
+        type: 'gallery',
+        images: [
+          {
+            src: photo('pemling-welcome-sign'),
+            alt: 'A wooden sign nailed to a tree that says Welcome to Pemling Waterfall',
+            caption: 'Welcome to Pemling Waterfall.',
+          },
+          {
+            src: photo('pemling-waterfall-bike'),
+            alt: 'A cyclist holding his bike up over his head in front of the waterfall',
+            caption: 'Bikes up! The first cyclists at Pemling.',
+          },
+        ],
+      },
+      {
         type: 'list',
         items: [
           'Long talks with the locals.',
@@ -252,6 +296,12 @@ export const posts = [
           'Unlimited tea and music.',
           'And, not to mention, a swim in the chilly cold water of the waterfall.',
         ],
+      },
+      {
+        type: 'image',
+        src: photo('pemling-bonfire'),
+        alt: 'A bonfire burning at night',
+        caption: 'Bonfire night at Pemling.',
       },
       {
         type: 'day',
@@ -268,6 +318,18 @@ export const posts = [
         ],
       },
       {
+        type: 'image',
+        src: photo('chuikhim-paragliding-selfie'),
+        alt: 'Two of us in helmets giving a thumbs up at the paragliding take-off point',
+        caption: 'Thumbs up before take-off at Chuikhim.',
+      },
+      {
+        type: 'image',
+        src: photo('yelbong-fest-night'),
+        alt: 'The festival ground at night, lit up with blue and white lights and people walking around',
+        caption: 'Back in Yelbong. The festival at night.',
+      },
+      {
         type: 'day',
         day: 'Day 4 · 12 January',
         title: 'Yelbong to Birtamode, about 100 km',
@@ -277,6 +339,23 @@ export const posts = [
           { time: '', text: 'Reached Birtamode.' },
         ],
         after: ['About 100 km in one day, all the way home.'],
+      },
+      {
+        type: 'gallery',
+        images: [
+          {
+            src: photo('yelbong-railway-bridge'),
+            alt: 'A cyclist riding across an old steel railway bridge over a wide river',
+            caption: 'Crossing an old railway bridge on the way home.',
+            wide: true,
+          },
+          {
+            src: photo('yelbong-road-home'),
+            alt: 'A cyclist on a long straight road lined with trees',
+            caption: 'The long road back to Birtamode.',
+            wide: true,
+          },
+        ],
       },
       {
         type: 'note',
