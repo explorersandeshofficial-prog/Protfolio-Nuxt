@@ -30,7 +30,7 @@ export default {
         { label: 'Ball', value: 'Size 4, heavy, low bounce' },
         { label: 'Subs', value: 'As many as you like, any time' },
         { label: 'Court', value: 'Small, with lines, not walls' },
-        { label: 'Our games', value: 'Friendly, usually one booked hour' },
+        { label: 'Our games', value: 'Friendly games with friends' },
       ],
     },
     {
