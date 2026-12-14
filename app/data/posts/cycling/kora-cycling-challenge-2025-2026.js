@@ -4,13 +4,32 @@ export default {
   slug: 'kora-cycling-challenge-2025-2026',
   title: 'Kora 2025 and 2026: riding for a cause',
   date: '2026-12-14',
-  readTime: '4 min read',
+  readTime: '5 min read',
   excerpt:
-    'Every July, thousands of people across Nepal get on their bikes for Kora. I rode it in 2025 and again in 2026. Here is what Kora is and why I keep going back.',
+    'Kora is not just a 50 km ride. It is a day when women, men and children of Jhapa ride together for a cause. I rode it in 2025 and again in 2026. Here is what Kora is and why I keep going back.',
   image: photo('kora25-start-group'),
   imageAlt: 'A big crowd of Jhapa Kora riders in red jerseys and helmets, with the Nepal flag and a Jhapa Kora flag, ready to start',
   body: [
     'Kora is a cycling challenge that happens every year on the third Saturday of July. You ride, and the kilometres you ride help raise money for a cause. I rode it in 2025, and I was back again in 2026.',
+
+    { type: 'heading', text: 'What Kora means to me' },
+    {
+      type: 'note',
+      label: 'In my words',
+      text: '‘कोरा’ (Kora) भनेको केवल ५० किलोमिटरको यात्रा मात्र होइन। Kora is not just a 50 km ride.',
+    },
+    'It is a community gathering. For one day, people with different thoughts and different reasons all ride for the same cause, and you get to know them along the way.',
+    'The ride goes through streets, jungles and villages, and it carries a message with it: the bicycle is still alive in our society. Kora brings women, men and children together, for health, for social causes and just to meet people, and gets everyone to ride at least one day in the year.',
+    {
+      type: 'list',
+      items: [
+        'Women come for equal participation.',
+        'Men come for their long-time hobby.',
+        'Young riders come for the energy and the challenge.',
+        'Children come to try something new.',
+      ],
+    },
+    'Some finish the ride and some don’t. But everyone goes home with their own story, and in every story the bicycle is the hero.',
 
     { type: 'heading', text: 'What is Kora?' },
     'A kora is a walk around a holy place. Kora the cycling challenge takes that idea and puts it on a bike.',
@@ -48,7 +67,7 @@ export default {
     },
 
     { type: 'heading', text: 'Jhapa Kora 2026' },
-    'On 18 July 2026 I was back for #JhapaKora26. We got our red Kora 26 jerseys with JHAPA KORA on them, and there were riders of every age, kids included, in their helmets.',
+    'On 18 July 2026 I was back for #JhapaKora26, our ride of about 50 km round. We got our red Kora 26 jerseys with JHAPA KORA on them, and there were riders of every age, kids included, in their helmets.',
     'At the finish we got our medals and took a big group photo, everyone with fists and fingers up in the air. That photo says it all.',
     {
       type: 'image',
@@ -56,6 +75,8 @@ export default {
       alt: 'A hand holding a gold Kora 26 Finisher medal on a red ribbon, with bicycles behind',
       caption: '18 July 2026. Kora 26, finisher.',
     },
+    'A big thank you to the Kora 026 organisers, and especially to Jhapa Cycling Club for bringing all of us together for the show.',
+    { type: 'link', to: 'https://www.facebook.com/reel/1062355176231195', text: 'Watch a short Jhapa Kora 2026 reel by Manoj Basnet and Camp 8586 (Facebook)' },
     'This year the money went to Project Edukick in Sarlahi. It helps 400 children stay in school, away from child labour and early marriage.',
     'And across Nepal, Kora 26 was the biggest one so far:',
     {
@@ -72,7 +93,7 @@ export default {
       label: 'Want to join?',
       text: 'Kora happens on the third Saturday of every July. Keep an eye on the Kora Challenge page and your local cycling club around June to register.',
     },
-    'Two years in a row now. See you on the road at Kora 2027.',
+    'Two years in a row now. See you next year, on the road at Kora 2027. 🫰🩵',
     { type: 'link', to: '/blogs/yelbong-adventure-fest-cycling-kalimpong', text: 'Read about our Yelbong ride with Jhapa Cycling Club' },
   ],
 }

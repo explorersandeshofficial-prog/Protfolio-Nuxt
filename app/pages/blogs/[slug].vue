@@ -142,7 +142,7 @@ useHead({
 
           <!-- Link to another story -->
           <p v-else-if="block.type === 'link'">
-            <NuxtLink :to="block.to" class="inline-flex items-center gap-2 font-semibold underline underline-offset-4 hover:no-underline">
+            <NuxtLink :to="block.to" :target="block.to.startsWith('http') ? '_blank' : undefined" class="inline-flex items-center gap-2 font-semibold underline underline-offset-4 hover:no-underline">
               {{ block.text }} <ArrowRight :size="16" />
             </NuxtLink>
           </p>

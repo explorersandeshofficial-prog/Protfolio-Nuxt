@@ -21,17 +21,11 @@ import { Icon } from '@iconify/vue';
         <div class="flex flex-col space-y-5 pt-25">
           <span class="text-lg font-bold text-stone-900">@sedaisandesh</span>
           <div class="flex space-x-4">
-            <a href="https://instagram.com" class="text-stone-900 hover:text-stone-600">
+            <a href="https://www.instagram.com/sedaisandesh/" target="_blank" rel="noopener" aria-label="Instagram" class="text-stone-900 hover:text-stone-600">
               <Icon icon="fa6-brands:instagram" class="w-8 h-8" />
             </a>
-            <a href="https://facebook.com" class="text-stone-900 hover:text-stone-600">
+            <a href="https://www.facebook.com/sandesh.hero.94/" target="_blank" rel="noopener" aria-label="Facebook" class="text-stone-900 hover:text-stone-600">
               <Icon icon="fa6-brands:facebook" class="w-8 h-8" />
-            </a>
-            <a href="https://twitter.com" class="text-stone-900 hover:text-stone-600">
-              <Icon icon="fa6-brands:x-twitter" class="w-8 h-8" />
-            </a>
-            <a href="https://linkedin.com" class="text-stone-900 hover:text-stone-600">
-              <Icon icon="fa6-brands:linkedin" class="w-8 h-8" />
             </a>
           </div>
         </div>

@@ -45,10 +45,8 @@ const shownPosts = computed(() => {
 const countFor = (topic) => (topic === 'All' ? posts.length : posts.filter((post) => post.topic === topic).length)
 
 const socials = [
-  { name: 'Instagram', icon: 'fa6-brands:instagram', href: 'https://instagram.com/sedaisandesh' },
-  { name: 'Facebook', icon: 'fa6-brands:facebook', href: 'https://facebook.com' },
-  { name: 'X (Twitter)', icon: 'fa6-brands:x-twitter', href: 'https://twitter.com' },
-  { name: 'LinkedIn', icon: 'fa6-brands:linkedin', href: 'https://linkedin.com' },
+  { name: 'Instagram', icon: 'fa6-brands:instagram', href: 'https://www.instagram.com/sedaisandesh/' },
+  { name: 'Facebook', icon: 'fa6-brands:facebook', href: 'https://www.facebook.com/sandesh.hero.94/' },
 ]
 
 useSeoMeta({
