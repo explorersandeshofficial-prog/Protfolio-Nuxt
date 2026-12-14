@@ -2,6 +2,7 @@
 // The folder a post sits in is its section on the blog page:
 //
 //   posts/cycling   bike rides and riding tips
+//   posts/fitness   gym, futsal, hikes and how I stay fit
 //   posts/travel    trips and treks
 //   posts/guides    how-to pages for places and planning
 //   posts/stories   short stories
@@ -15,7 +16,7 @@
 export { photo } from './photo'
 
 // The sections, in the order they show on the blog page.
-export const topics = ['Cycling', 'Travel', 'Guides', 'Stories', 'Tech']
+export const topics = ['Cycling', 'Fitness', 'Travel', 'Guides', 'Stories', 'Tech']
 
 const files = import.meta.glob('./posts/*/*.js', { eager: true, import: 'default' })
 
