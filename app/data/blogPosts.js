@@ -24,6 +24,137 @@ export const topics = ['Travel', 'Guides', 'Stories', 'Tech']
 
 export const posts = [
   {
+    slug: 'domukha-jhapa-local-guide',
+    title: 'Domukha: a local’s guide to our river spot near Surunga',
+    date: '2026-12-14',
+    topic: 'Guides',
+    readTime: '6 min read',
+    excerpt:
+      'Just down the hill from my hometown, 5 to 10 minutes from Surunga. How to get there, the two ways in, what to see and the small things only locals tell you.',
+    image: photo('domukha-cover'),
+    imageAlt: 'Sandesh and a friend standing by the big yellow I love Domukha sign, with the Kankai river and hills behind',
+    body: [
+      'Surunga is my hometown, and Domukha is just down the hill from it. We have been going there since we were kids. A lot of our childhood happened by that river. In summer we went in the evening, at night, any time really. It is that close.',
+      'Honestly, it is a really, really beautiful place. So let me show you around like a local would.',
+      {
+        type: 'facts',
+        items: [
+          { label: 'Where', value: 'Shivasatakshi Municipality–10, Jhapa' },
+          { label: 'River', value: 'Kankai (Kankai Mai)' },
+          { label: 'From Surunga', value: '5 to 10 minutes by bike or car' },
+          { label: 'From Birtamod', value: 'About 20 km, around half an hour' },
+          { label: 'Entry', value: 'Free. You may pay a little for parking.' },
+          { label: 'Best time', value: 'October to April, mornings and evenings' },
+        ],
+      },
+
+      { type: 'heading', text: 'What Domukha is' },
+      'Domukha sits on the bank of the Kankai river, right where it comes out of the Chure hills and onto the flat land of Jhapa. Across the water you are already looking at Ilam. Behind you is the Terai. You get the hills and the river in one look.',
+      'Domukha means “two mouths”. The common story is that the name comes from the river being split in two here. The Kankai irrigation dam (the headworks) sends part of the water into a big canal that runs south and waters farms across Shivasatakshi, Kamal, Gauradaha and around. So the river leaves Domukha by two mouths.',
+      {
+        type: 'image',
+        src: photo('domukha-river-arms-open'),
+        alt: 'Sandesh with his back to the camera and arms wide open, facing the wide Kankai river and green hills',
+        caption: 'The Kankai, with the Chure hills on the other side. This view never gets old.',
+      },
+
+      { type: 'heading', text: 'How to get there: two ways in' },
+      'Park your bike or car, then walk in. There are two ways to reach the river spot, and which one you pick depends on how much you want to see.',
+      {
+        type: 'list',
+        items: [
+          'From Maidhar (easiest): turn north from the East–West Highway at Maidhar. Domukha is about 3 km up, 5 to 10 minutes. The road is blacktopped. If you only want to see the Domukha park side, go this way.',
+          'From Surunga (our side): from Surunga you have to cross the Julunge bridge, a suspension bridge over the river. People cross it on bikes too, but that is at your own risk. Take this side if you want to see more and walk around more.',
+        ],
+      },
+      {
+        type: 'note',
+        label: 'Local tip',
+        text: 'First time? Come in from Maidhar, see the park, and then cross the Julunge bridge on foot to see our side. You get both without any risk.',
+      },
+      'Coming from far? Fly to Bhadrapur or take a bus to Birtamod. From Birtamod, buses and jeeps run to Surunga and Maidhar, or you can take a taxi. If you are on the East–West Highway already, just watch for the Maidhar turn.',
+
+      { type: 'heading', text: 'What to see and do' },
+      {
+        type: 'list',
+        items: [
+          'The river: sit on the bank, put your feet in, watch the water. That is the main thing, and it is enough.',
+          'The I ♥ Domukha sign by the dam: everyone takes a photo here. You will too.',
+          'The umbrella lane: a path covered in colourful hanging umbrellas. Best in the morning light.',
+          'The Kirati-style house: a small house painted with traditional patterns, in the park.',
+          'The tree grove: tall trees with painted trunks and lots of shade. Good for a long sit.',
+          'Picnic: Domukha is a classic picnic spot. Families and friends come for the whole day.',
+          'Temples: there is a Vaishnav Devi temple nearby, and Satakshi Dham is about 5 km away.',
+        ],
+      },
+      {
+        type: 'gallery',
+        images: [
+          {
+            src: photo('domukha-umbrella-lane'),
+            alt: 'A friend standing on a brick path under rows of bright hanging umbrellas',
+            caption: 'The umbrella lane, on a clear morning.',
+          },
+          {
+            src: photo('domukha-umbrella-bench'),
+            alt: 'A friend sitting on a painted bench under hanging umbrellas and prayer flags',
+            caption: 'A painted bench under the umbrellas.',
+          },
+          {
+            src: photo('domukha-kirat-house'),
+            alt: 'A small two-floor house with a thatched roof, painted with black and red traditional patterns',
+            caption: 'The Kirati-style house in the park.',
+          },
+          {
+            src: photo('domukha-tree-grove'),
+            alt: 'Sandesh and a friend sitting on tree stumps among tall trees with red and white painted trunks',
+            caption: 'The tree grove. Shade all day.',
+          },
+        ],
+      },
+
+      { type: 'heading', text: 'When to go' },
+      'October to April is the best time. The air is clear, the sun is soft and you can sit by the river for hours.',
+      'In summer it gets hot, so locals like us go in the evening or at night, when the breeze comes off the river. In the monsoon (June to September) the Kankai fills up fast and turns brown. Enjoy it from the bank, not from the water.',
+      'There are two special days too. On Magh 1 (Maghe Sankranti, mid-January) the Kankai Mai Mela fills the riverbank with people from Jhapa, Ilam, Morang and even India. In the month of Shrawan, Bol Bam devotees come to the Kankai for water to offer to Lord Shiva.',
+
+      { type: 'heading', text: 'Good to know' },
+      {
+        type: 'list',
+        items: [
+          'Entry is free. Parking may cost a little. Keep some small notes.',
+          'The park is open in the daytime, roughly from early morning to around 5 or 6 PM.',
+          'There are small food stalls and picnic spots. For a proper meal, Surunga or Maidhar is only minutes away.',
+          'The river current is stronger than it looks, especially near the dam. Only swim where locals swim, and watch kids near the water.',
+          'Carry your rubbish back with you. We grew up by this river. Please leave it as clean as you found it.',
+          'Animal sacrifice is not allowed at the Vaishnav Devi temple.',
+        ],
+      },
+      {
+        type: 'note',
+        label: 'Make a day of it',
+        text: 'Domukha in the morning, Jamunkhadi near Surunga for a walk with the birds, and Satakshi Dham in the evening. All three are close to each other.',
+      },
+      { type: 'link', to: '/blogs/best-places-to-hike-around-jhapa', text: 'More places around Jhapa, including Jamunkhadi' },
+
+      { type: 'heading', text: 'Why I want people to know our own places' },
+      'I have heard that in China, people really dress up and promote their own places, even small villages near home, along with their own culture. I have not been to China, so I looked it up.',
+      'It is true. Since 2023, China’s tourism ministry has worked with apps like Douyin (Chinese TikTok) and Xiaohongshu to push rural tourism. Ordinary people in small counties make short videos about their local food, festivals and views, and visitors follow. Chinese tourism experts also say a village should sell its own culture, not copy what another village is doing. As of 2025, China had 19 villages on UN Tourism’s Best Tourism Villages list, more than any other country.',
+      'We can do the same, in our own way. We don’t need to wait for a big budget. We can:',
+      {
+        type: 'list',
+        items: [
+          'Post good photos and honest tips about the places near our homes.',
+          'Bring friends from outside and show them around ourselves.',
+          'Eat at the local stalls and buy from local people.',
+          'Tell the stories: our festivals, our Kirati and Rajbanshi culture, the Mai Mela, the river.',
+          'Keep the place clean, so the next visitor loves it too.',
+        ],
+      },
+      'Domukha is just one place. Every town in Nepal has a Domukha of its own. Let’s start with the one down the hill.',
+    ],
+  },
+  {
     slug: 'kanchenjunga-south-base-camp-trek-itinerary',
     title: 'My Kanchenjunga South trek: a day-by-day itinerary',
     date: '2026-12-13',
@@ -506,6 +637,33 @@ export const posts = [
         caption: 'Evening, with a Lali Gurans in hand.',
       },
       'We Nepali can proudly say that TMJ is one of the gems of Nepal. Everyone must experience these places, for at least a few days.',
+
+      { type: 'heading', text: 'Going to Gufa Pokhari yourself' },
+      'Gufa Pokhari is a small holy lake at about 2,890 m on the Milke Danda ridge, right where Sankhuwasabha meets Terhathum. Hindus, Kirati people and Buddhists all treat it as sacred. Locals say it grants wishes.',
+      {
+        type: 'facts',
+        items: [
+          { label: 'Road', value: 'Dharan → Bhedetar → Dhankuta → Hile → Basantapur → Gufa Pokhari' },
+          { label: 'Dharan to Basantapur', value: 'About 4 hours' },
+          { label: 'Basantapur to the lake', value: 'About 3 hours on a dirt road, or about 5 hours on foot' },
+          { label: 'Plan for', value: 'At least 2 days and 1 night from Dharan' },
+        ],
+      },
+      {
+        type: 'list',
+        items: [
+          'Rhododendrons: about 28 of Nepal’s 32 kinds grow along this ridge. Mid-March to early May is when the forest turns red and pink.',
+          'Clear views: October to November is best. On a good day you can see Makalu and Kanchenjunga.',
+          'Snow: come in winter (December to February) if you want to play in snow. Nights are freezing.',
+          'Sunrise: walk up Menchhayem hill, about half an hour from the lake, to watch the sun come up over the clouds.',
+          'Caves: there are small meditation caves above the lake. Ask a local to show you, they are easy to miss.',
+        ],
+      },
+      {
+        type: 'note',
+        label: 'Before you ride up',
+        text: 'Take out cash in Dharan or Hile, because there are no ATMs further up. The last part of the road is rough but bikes make it. Lodges by the lake are simple teahouses. Bring warm layers, the wind up there is strong. And please don’t swim in the lake or leave rubbish, it is a holy place.',
+      },
     ],
   },
   {
@@ -555,6 +713,24 @@ export const posts = [
         ],
       },
       'Plan A gave us a puncture and a U-turn. Plan B gave us snow. Sometimes the second plan is the one you remember.',
+
+      { type: 'heading', text: 'Next time: walking on to Phalelung' },
+      'We only went up and down by Land Rover. But Sandakpur is also the middle of a beautiful, quiet walk along the ridge, from Maipokhari in Ilam to Phalelung in Panchthar. Not many people do it yet, and that is the charm.',
+      {
+        type: 'list',
+        items: [
+          'Day 1: Maipokhari (about 2,100 m, a holy lake and a Ramsar wetland) to Hile, 2 to 3 hours through fog and forest.',
+          'Day 2: Hile over Chintapu, one of Ilam’s highest hills, and down to Goruaahle. There are no villages or tea houses on the way, so carry food and water.',
+          'Day 3: a long, steep climb through white rhododendron forest to Dhuppitar, then the last push up to Sandakpur.',
+          'After that: along the ridge to Charrate and on to Phalelung, with Kumbhakarna (Jannu) in front of you.',
+        ],
+      },
+      'On the way the trail goes in and out of Nepal and India’s Singalila National Park, so stay with the marked path. Near the top there is the Shree Mai Bhagwati temple, and Kalpokhari, a small dark-water pond, is about 30 minutes away. The forests here are home to red pandas, so walk quietly and you might get lucky.',
+      {
+        type: 'note',
+        label: 'Good to know',
+        text: 'You don’t need a special trekking permit, but carry your citizenship card or passport for the border checkposts. Take out cash in Ilam or Phidim, because there are no ATMs up on the ridge. Above 3,000 m, go slow. And the weather on this ridge changes fast, as we found out.',
+      },
       { type: 'link', to: '/blogs/long-ride-tips-before-you-go', text: 'My long ride tips' },
     ],
   },
@@ -565,7 +741,7 @@ export const posts = [
     topic: 'Travel',
     readTime: '6 min read',
     excerpt:
-      'Our work was in Hetauda. Somehow it turned into four days on the bike: Lumbini, Chitwan, Janakpur, Dhanushadham and Koshi Tappu.',
+      'Our work was in Hetauda. Somehow it turned into four days on the bike: Lumbini, Kapilvastu, Chitwan, Janakpur, Dhanushadham and Koshi Tappu.',
     image: photo('ride-mayadevi-meditate'),
     imageAlt: 'A silhouette of Sandesh meditating between two trees, with the white Maya Devi Temple behind',
     body: [
@@ -574,7 +750,7 @@ export const posts = [
       {
         type: 'facts',
         items: [
-          { label: 'Route', value: 'Itahari → Lumbini → Sauraha → Janakpur → Koshi Tappu → home' },
+          { label: 'Route', value: 'Itahari → Lumbini → Kapilvastu → Sauraha → Janakpur → Koshi Tappu → home' },
           { label: 'Days on the bike', value: '4' },
           { label: 'Best surprise', value: 'Koshi Tappu at sunset' },
           { label: 'Road', value: 'Mostly the Mahendra (East–West) Highway' },
@@ -621,7 +797,7 @@ export const posts = [
       {
         type: 'day',
         day: 'Day 2 · Friday',
-        title: 'Lumbini, then back to Sauraha',
+        title: 'Lumbini, Kapilvastu, then back to Sauraha',
         after: [
           'We started early at the Sacred Garden. It was misty and quiet, and the Maya Devi Temple looked white against the grey sky.',
           'This is the place where Lord Buddha was born. The proof is the Ashoka Pillar, which carries an inscription from Emperor Ashoka about his visit to the Buddha’s birthplace. Lumbini has been a UNESCO World Heritage Site since 1997.',
@@ -643,7 +819,10 @@ export const posts = [
           },
         ],
       },
-      'After Lumbini we rode back east towards Chitwan. On the way, we stopped at an amazing temple near Chitwan. By then it was already dark, and the golden chariot in front of the temple was glowing under the lights.',
+      'From Lumbini we rode west to Kapilvastu. If Lumbini is where the Buddha was born, Kapilvastu is where he grew up. At Tilaurakot you walk through what is left of the old Shakya palace, where Prince Siddhartha lived for 29 years before he left everything behind. Then we went a little further down, close to the India border.',
+      'So in one day we saw both places: where he was born, and where he lived as a prince. It felt special to stand in both.',
+      { type: 'link', to: '/blogs/first-visit-to-lumbini-guide', text: 'What to see in Lumbini and Kapilvastu' },
+      'After Kapilvastu we rode back east towards Chitwan. On the way, we stopped at an amazing temple near Chitwan. By then it was already dark, and the golden chariot in front of the temple was glowing under the lights.',
       {
         type: 'image',
         src: photo('ride-chitwan-chariot-temple'),
@@ -848,12 +1027,12 @@ export const posts = [
   },
   {
     slug: 'first-visit-to-lumbini-guide',
-    title: 'A first visit to Lumbini: what to know',
+    title: 'A first visit to Lumbini and Kapilvastu: what to know',
     date: '2026-12-13',
     topic: 'Guides',
-    readTime: '3 min read',
+    readTime: '6 min read',
     excerpt:
-      'Where to start, when to go and how to get around the birthplace of the Buddha, from someone who just went for the first time.',
+      'Where the Buddha was born, where he grew up, and the old sites in between. What to see, in what order, from someone who just went for the first time.',
     image: photo('ride-mayadevi-friends'),
     imageAlt: 'Sandesh in a Dhaka topi standing barefoot with a friend in front of the Maya Devi Temple',
     body: [
@@ -861,6 +1040,7 @@ export const posts = [
 
       { type: 'heading', text: 'What Lumbini is' },
       'Lumbini is the birthplace of Siddhartha Gautama, the Buddha. It has been a UNESCO World Heritage Site since 1997.',
+      'The story in short: Queen Maya Devi of Kapilvastu was on her way to her mother’s home in Devdaha. In the sal grove of Lumbini she bathed in a pond, held the branch of a tree, and gave birth to the prince. It was the full moon of Baisakh.',
       'The whole area follows a master plan by the Japanese architect Kenzo Tange, approved in 1978. It has three parts:',
       {
         type: 'list',
@@ -875,8 +1055,9 @@ export const posts = [
       {
         type: 'list',
         items: [
-          'The Maya Devi Temple, built over the spot where the Buddha is believed to have been born.',
-          'The Ashoka Pillar, put up by Emperor Ashoka. Its inscription is the proof that this is the Buddha’s birthplace.',
+          'The Maya Devi Temple, built over the spot where the Buddha is believed to have been born. Inside, deep down, is the marker stone that shows the exact spot, and an old stone carving of Maya Devi holding the tree branch.',
+          'The Ashoka Pillar, put up by Emperor Ashoka. Its inscription is the proof that this is the Buddha’s birthplace. It says the king came here himself, and that because the Buddha was born here, the village tax was cut to one eighth.',
+          'The Puskarini, the holy pond next to the temple where Maya Devi bathed before the birth.',
           'A few of the monasteries in the Monastic Zone. Each one looks like it came from a different country, because it did.',
           'The Lumbini Gate at night, when it is lit up in green and gold.',
         ],
@@ -899,7 +1080,41 @@ export const posts = [
         alt: 'A silhouette of Sandesh meditating between two trees, with the white Maya Devi Temple behind',
         caption: 'Ten quiet minutes in front of the Maya Devi Temple.',
       },
-      { type: 'link', to: '/blogs/itahari-to-lumbini-chitwan-janakpur-ride', text: 'Read the full ride to Lumbini' },
+
+      { type: 'heading', text: 'Don’t stop at Lumbini: go to Kapilvastu' },
+      'Lumbini is where the Buddha was born. Kapilvastu is where he grew up. Most visitors skip it, and that is a mistake. It is only about 27 km west, under an hour by bike, and it is very calm. Some days you will have the whole place to yourself.',
+      'The sites are spread around Taulihawa, the main town of Kapilvastu district:',
+      {
+        type: 'list',
+        items: [
+          'Tilaurakot (about 3 km from Taulihawa): the old capital of the Shakya kingdom, where Prince Siddhartha lived for 29 years. You can walk on the brick walls and gates of the palace. The east gate is said to be the one he left from when he gave up his life as a prince. The Kapilvastu Museum is next to it.',
+          'Kudan (about 2.5 km south of Taulihawa): where his father, King Suddhodana, met the Buddha for the first time after his enlightenment.',
+          'Gotihawa (about 4 km from Taulihawa): linked to Krakuchhanda, a Buddha before ours. Emperor Ashoka put up a pillar here too. Only the lower part is left.',
+          'Niglihawa (about 7 km north of Taulihawa): the birthplace of Kanakamuni Buddha, with an Ashoka pillar broken into two pieces.',
+          'Sagarhawa (about 9 km north of Taulihawa): beside a long lake, where the Shakyas were killed by King Virudhaka. Their people later built stupas here in their memory.',
+        ],
+      },
+      {
+        type: 'note',
+        label: 'Two Kapilvastus?',
+        text: 'India also has a place called Kapilavastu, at Piprahwa in Uttar Pradesh, about 16 km away across the border. Some experts think the old city was there. Most agree it was Tilaurakot. Kapilvastu district sits right on the India border, and Krishnanagar is the main crossing, across from Barhni in India.',
+      },
+
+      { type: 'heading', text: 'More of Greater Lumbini' },
+      'Lumbini, Kapilvastu, Devdaha and Ramagrama together are called Greater Lumbini. If you have one more day:',
+      {
+        type: 'list',
+        items: [
+          'Devdaha (Rupandehi): the old capital of the Koliya kingdom and the home town of Maya Devi, and of Yasodhara, the Buddha’s wife.',
+          'Ramagrama (Nawalparasi): after the Buddha died, his relics were split into eight parts. The Koliyas built a stupa here for their part. It is said to be the only one of those eight stupas that was never opened.',
+        ],
+      },
+      {
+        type: 'note',
+        label: 'A simple plan',
+        text: 'Day 1: Lumbini early in the morning, Sacred Garden and a few monasteries. Afternoon: ride to Kapilvastu for Tilaurakot and Kudan. Day 2: Devdaha or Ramagrama on your way out east.',
+      },
+      { type: 'link', to: '/blogs/itahari-to-lumbini-chitwan-janakpur-ride', text: 'Read the full ride to Lumbini and Kapilvastu' },
     ],
   },
   {
