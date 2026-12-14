@@ -110,6 +110,11 @@ useHead({
         fetchpriority="high"
         class="w-full aspect-[4/3] object-cover border border-stone-800 mt-10"
       />
+      <p v-if="post.imageCredit" class="text-xs text-stone-500 mt-2">
+        Photo:
+        <a v-if="post.imageCreditLink" :href="post.imageCreditLink" target="_blank" rel="noopener" class="underline underline-offset-2 hover:no-underline">{{ post.imageCredit }}</a>
+        <template v-else>{{ post.imageCredit }}</template>
+      </p>
 
       <nav v-if="sections.length >= 3" aria-labelledby="toc-heading" class="mt-10 border border-stone-800 bg-[#E5E0D8] p-5">
         <h2 id="toc-heading" class="text-sm font-semibold uppercase tracking-widest text-stone-600">In this story</h2>
@@ -164,7 +169,15 @@ useHead({
               class="w-full aspect-[4/5] sm:aspect-[4/3] object-cover border border-stone-800"
               :class="{ 'object-bottom': block.focus === 'bottom' }"
             />
-            <figcaption v-if="block.caption" class="text-sm text-stone-600 mt-2">{{ block.caption }}</figcaption>
+            <figcaption v-if="block.caption || block.credit" class="text-sm text-stone-600 mt-2">
+              {{ block.caption }}
+              <!-- Credit for photos that are not mine, e.g. free photos from Wikimedia Commons -->
+              <span v-if="block.credit" class="block text-xs text-stone-500 mt-1">
+                Photo:
+                <a v-if="block.creditLink" :href="block.creditLink" target="_blank" rel="noopener" class="underline underline-offset-2 hover:no-underline">{{ block.credit }}</a>
+                <template v-else>{{ block.credit }}</template>
+              </span>
+            </figcaption>
           </figure>
 
           <!-- Two-column photo grid -->
@@ -177,7 +190,14 @@ useHead({
                 class="w-full object-cover border border-stone-800"
                 :class="photo.wide ? 'aspect-[16/10]' : 'aspect-[3/4]'"
               />
-              <figcaption v-if="photo.caption" class="text-sm leading-snug text-stone-600 mt-2">{{ photo.caption }}</figcaption>
+              <figcaption v-if="photo.caption || photo.credit" class="text-sm leading-snug text-stone-600 mt-2">
+                {{ photo.caption }}
+                <span v-if="photo.credit" class="block text-xs text-stone-500 mt-1">
+                  Photo:
+                  <a v-if="photo.creditLink" :href="photo.creditLink" target="_blank" rel="noopener" class="underline underline-offset-2 hover:no-underline">{{ photo.credit }}</a>
+                  <template v-else>{{ photo.credit }}</template>
+                </span>
+              </figcaption>
             </figure>
           </div>
 
