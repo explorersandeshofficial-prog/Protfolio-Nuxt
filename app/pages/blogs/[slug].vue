@@ -1,6 +1,6 @@
 <script setup>
 import { Icon } from '@iconify/vue'
-import { ArrowLeft, ArrowRight, Clock, Link2, Check } from '@lucide/vue'
+import { ArrowLeft, ArrowRight, Clock, Link2, Check, MapPin } from '@lucide/vue'
 import { posts, findPost, formatDate } from '~/data/blogPosts'
 
 // Build a fresh page for each story, so links between stories always update.
@@ -25,6 +25,15 @@ const headingId = (text) => text.toLowerCase().replace(/[^a-z0-9]+/g, '-').repla
 const sections = post.body
   .filter((block) => block?.type === 'heading')
   .map((block) => ({ id: headingId(block.text), text: block.text }))
+
+// Route maps: an "Open in Google Maps" link built from the stops of a route block.
+// Stops marked road: false (walking parts of a trek) are left out of the directions.
+function mapsLink(block) {
+  const places = block.stops
+    .filter((stop) => stop.road !== false)
+    .map((stop) => encodeURIComponent(stop.place || `${stop.name}, Nepal`))
+  return `https://www.google.com/maps/dir/${places.join('/')}`
+}
 
 // Share buttons
 const pageUrl = useRequestURL().href
@@ -184,6 +193,45 @@ useHead({
               </li>
             </ol>
             <p v-for="line in block.after" :key="line" class="mt-4">{{ line }}</p>
+          </section>
+
+          <!-- Route map: the stops of a trip, with a link to the same route on Google Maps -->
+          <section v-else-if="block.type === 'route'" class="border border-stone-800 bg-[#E5E0D8] p-5" aria-label="Route">
+            <p class="text-sm font-semibold uppercase tracking-widest text-stone-600">{{ block.title || 'The route' }}</p>
+            <ol class="mt-4 flex flex-wrap items-start gap-y-4 text-base">
+              <li v-for="(stop, i) in block.stops" :key="`${stop.name}-${i}`" class="flex items-start">
+                <span class="flex flex-col items-center text-center min-w-16 max-w-28">
+                  <span
+                    class="w-3 h-3 rounded-full border-2 border-stone-900"
+                    :class="i === 0 || i === block.stops.length - 1 ? 'bg-stone-900' : 'bg-[#E5E0D8]'"
+                  />
+                  <span class="mt-1.5 font-semibold text-stone-900 leading-tight">{{ stop.name }}</span>
+                  <span v-if="stop.note" class="text-xs text-stone-600 leading-tight mt-0.5">{{ stop.note }}</span>
+                </span>
+                <span
+                  v-if="i < block.stops.length - 1"
+                  class="w-6 sm:w-8 mt-1.5"
+                  :class="block.stops[i + 1].road === false ? 'border-t-2 border-dotted border-stone-800' : 'h-px bg-stone-800/60'"
+                />
+              </li>
+            </ol>
+            <p v-if="block.summary" class="mt-4 text-base text-stone-700">{{ block.summary }}</p>
+            <img
+              v-if="block.image"
+              :src="block.image"
+              :alt="block.imageAlt"
+              loading="lazy"
+              class="mt-4 w-full border border-stone-800"
+            />
+            <p v-if="block.imageCredit" class="text-xs text-stone-600 mt-1">{{ block.imageCredit }}</p>
+            <a
+              :href="mapsLink(block)"
+              target="_blank"
+              rel="noopener"
+              class="mt-4 inline-flex items-center gap-2 h-10 px-4 border border-stone-800 rounded-full text-sm font-semibold hover:bg-stone-900 hover:text-[#E8DFD8] transition-colors"
+            >
+              <MapPin :size="16" /> Open this route in Google Maps
+            </a>
           </section>
         </template>
       </div>

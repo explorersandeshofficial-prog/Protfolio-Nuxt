@@ -48,6 +48,17 @@ export const posts = [
         ],
       },
 
+      {
+        type: 'route',
+        title: 'Getting to Domukha',
+        stops: [
+          { name: 'Birtamod' },
+          { name: 'Maidhar', note: 'turn north here', place: 'Maidhar, Jhapa, Nepal' },
+          { name: 'Domukha', place: 'Domukha, Shivasatakshi, Jhapa, Nepal' },
+        ],
+        summary: 'About 20 km from Birtamod. From Surunga it is 5 to 10 minutes, over the Julunge bridge.',
+      },
+
       { type: 'heading', text: 'What Domukha is' },
       'Domukha sits on the bank of the Kankai river, right where it comes out of the Chure hills and onto the flat land of Jhapa. Across the water you are already looking at Ilam. Behind you is the Terai. You get the hills and the river in one look.',
       'Domukha means “two mouths”. The common story is that the name comes from the river being split in two here. The Kankai irrigation dam (the headworks) sends part of the water into a big canal that runs south and waters farms across Shivasatakshi, Kamal, Gauradaha and around. So the river leaves Domukha by two mouths.',
@@ -172,6 +183,19 @@ export const posts = [
       {
         type: 'note',
         text: 'Kanchenjunga is a restricted area. You need special trekking permits and a licensed guide, so check the latest rules with a trekking agency before you plan.',
+      },
+      {
+        type: 'route',
+        title: 'The route',
+        stops: [
+          { name: 'Birtamod', note: 'by jeep' },
+          { name: 'Phidim', note: 'by jeep' },
+          { name: 'Yampudin', note: 'road ends', place: 'Yamphudin, Taplejung, Nepal' },
+          { name: 'New Jhoreni', note: 'on foot', road: false },
+          { name: 'Cheram', note: 'on foot', road: false },
+          { name: 'Oktang', note: 'view point', road: false },
+        ],
+        summary: 'Jeep from Birtamod to Yampudin, then on foot. The dotted part is the trek, so the map link only shows the road part.',
       },
       {
         type: 'day',
@@ -348,6 +372,18 @@ export const posts = [
           { label: 'Best surprise', value: 'Pemling Waterfall' },
           { label: 'Longest day', value: 'About 100 km back home' },
         ],
+      },
+      {
+        type: 'route',
+        title: 'The route',
+        stops: [
+          { name: 'Birtamode', place: 'Birtamod, Jhapa, Nepal' },
+          { name: 'Panitanki', note: 'border', place: 'Panitanki, West Bengal, India' },
+          { name: 'Bagrakote', place: 'Bagrakote, West Bengal, India' },
+          { name: 'Yelbong', place: 'Yelbong, Kalimpong, West Bengal, India' },
+          { name: 'Pemling', place: 'Pemling, Kalimpong, West Bengal, India' },
+        ],
+        summary: 'Out and back the same way: about 100 km home on the last day.',
       },
 
       {
@@ -596,6 +632,21 @@ export const posts = [
         ],
       },
       {
+        type: 'route',
+        title: 'The route',
+        stops: [
+          { name: 'Dharan' },
+          { name: 'Bhedetar' },
+          { name: 'Dhankuta' },
+          { name: 'Gufa Pokhari', note: 'night stop', place: 'Guphapokhari, Sankhuwasabha, Nepal' },
+          { name: 'Tinjure', place: 'Tinjure, Terhathum, Nepal' },
+        ],
+        summary: 'Dharan to Gufa Pokhari is about 129 km. Google Maps says 4 hr 26 min, but the last part is rough, so plan for longer.',
+        image: photo('tmj-route-map'),
+        imageAlt: 'Google Maps route from Dharan through Bhedetar, Dhankuta and Myanglung up to Guphapokhari, 129 km, 4 hr 26 min',
+        imageCredit: 'Map: Google Maps',
+      },
+      {
         type: 'gallery',
         images: [
           {
@@ -644,8 +695,8 @@ export const posts = [
         type: 'facts',
         items: [
           { label: 'Road', value: 'Dharan → Bhedetar → Dhankuta → Hile → Basantapur → Gufa Pokhari' },
-          { label: 'Dharan to Basantapur', value: 'About 4 hours' },
-          { label: 'Basantapur to the lake', value: 'About 3 hours on a dirt road, or about 5 hours on foot' },
+          { label: 'Dharan to the lake', value: 'About 129 km. Google Maps says 4.5 hours, but give it more' },
+          { label: 'Last part', value: 'A rough dirt road after Basantapur. Bikes and jeeps make it' },
           { label: 'Plan for', value: 'At least 2 days and 1 night from Dharan' },
         ],
       },
@@ -699,6 +750,16 @@ export const posts = [
           { label: 'Top', value: '3,636 m' },
         ],
       },
+      {
+        type: 'route',
+        title: 'Plan B route',
+        stops: [
+          { name: 'Phidim', place: 'Phidim, Panchthar, Nepal' },
+          { name: 'Bibalyate Bazar', note: 'left the bikes', place: 'Bibalyate, Ilam, Nepal' },
+          { name: 'Kala Pokhari', note: 'Land Rover', place: 'Kalipokhari, Ilam, Nepal' },
+          { name: 'Sandakpur', place: 'Sandakphu' },
+        ],
+      },
 
       { type: 'heading', text: 'What made it special' },
       {
@@ -750,11 +811,27 @@ export const posts = [
       {
         type: 'facts',
         items: [
-          { label: 'Route', value: 'Itahari → Lumbini → Kapilvastu → Sauraha → Janakpur → Koshi Tappu → home' },
+          { label: 'Route', value: 'Itahari → Lumbini → Kudan → Tilaurakot → Sauraha → Janakpur → Koshi Tappu → home' },
           { label: 'Days on the bike', value: '4' },
           { label: 'Best surprise', value: 'Koshi Tappu at sunset' },
           { label: 'Road', value: 'Mostly the Mahendra (East–West) Highway' },
         ],
+      },
+      {
+        type: 'route',
+        title: 'The route',
+        stops: [
+          { name: 'Itahari' },
+          { name: 'Lumbini', place: 'Lumbini, Rupandehi, Nepal' },
+          { name: 'Kudan', place: 'Kudan, Kapilvastu, Nepal' },
+          { name: 'Tilaurakot', place: 'Tilaurakot, Kapilvastu, Nepal' },
+          { name: 'Sauraha', place: 'Sauraha, Chitwan, Nepal' },
+          { name: 'Janakpur', place: 'Janakpur, Nepal' },
+          { name: 'Dhanushadham', place: 'Dhanushadham, Dhanusha, Nepal' },
+          { name: 'Koshi Tappu', place: 'Koshi Tappu Wildlife Reserve, Nepal' },
+          { name: 'Home', place: 'Itahari, Nepal' },
+        ],
+        summary: 'Four days on the bike, mostly on the East–West Highway.',
       },
 
       {
@@ -819,7 +896,24 @@ export const posts = [
           },
         ],
       },
-      'From Lumbini we rode west to Kapilvastu. If Lumbini is where the Buddha was born, Kapilvastu is where he grew up. At Tilaurakot you walk through what is left of the old Shakya palace, where Prince Siddhartha lived for 29 years before he left everything behind. Then we went a little further down, close to the India border.',
+      'From Lumbini we rode west to Kapilvastu. If Lumbini is where the Buddha was born, Kapilvastu is where he grew up.',
+      'Our first stop was Kudan, just south of Taulihawa and close to the India border. This is where King Suddhodana is said to have met his son again, for the first time after he became the Buddha. The big old brick stupa is still standing.',
+      'Then we went to Kapilvastu Durbar at Tilaurakot, the old palace of the Shakya kings. Prince Siddhartha lived here for 29 years before he left everything behind. Today it is low brick walls in the grass, with huge old trees all around. Quiet, and very special.',
+      {
+        type: 'gallery',
+        images: [
+          {
+            src: photo('ride-kudan-stupa'),
+            alt: 'Sandesh in a Dhaka topi with arms open in front of a large old brick stupa at Kudan',
+            caption: '1:31 PM. The old brick stupa at Kudan.',
+          },
+          {
+            src: photo('ride-tilaurakot-ruins'),
+            alt: 'Low brick foundations of the old palace in green grass, with big trees behind, at Tilaurakot',
+            caption: '2:27 PM. What is left of Kapilvastu Durbar, Tilaurakot.',
+          },
+        ],
+      },
       'So in one day we saw both places: where he was born, and where he lived as a prince. It felt special to stand in both.',
       { type: 'link', to: '/blogs/first-visit-to-lumbini-guide', text: 'What to see in Lumbini and Kapilvastu' },
       'After Kapilvastu we rode back east towards Chitwan. On the way, we stopped at an amazing temple near Chitwan. By then it was already dark, and the golden chariot in front of the temple was glowing under the lights.',
@@ -1083,7 +1177,17 @@ export const posts = [
 
       { type: 'heading', text: 'Don’t stop at Lumbini: go to Kapilvastu' },
       'Lumbini is where the Buddha was born. Kapilvastu is where he grew up. Most visitors skip it, and that is a mistake. It is only about 27 km west, under an hour by bike, and it is very calm. Some days you will have the whole place to yourself.',
-      'The sites are spread around Taulihawa, the main town of Kapilvastu district:',
+      {
+        type: 'route',
+        title: 'Lumbini to Kapilvastu',
+        stops: [
+          { name: 'Lumbini', place: 'Maya Devi Temple, Lumbini, Nepal' },
+          { name: 'Kudan', place: 'Kudan, Kapilvastu, Nepal' },
+          { name: 'Tilaurakot', place: 'Tilaurakot, Kapilvastu, Nepal' },
+        ],
+        summary: 'About 27 km from Lumbini to Tilaurakot. Kudan is on the way, just south of Taulihawa.',
+      },
+      'The sites are spread around Taulihawa, the main town of Kapilvastu district. We did Kudan first and then Tilaurakot, which is an easy order because Kudan is on the south side of town:',
       {
         type: 'list',
         items: [
@@ -1093,6 +1197,12 @@ export const posts = [
           'Niglihawa (about 7 km north of Taulihawa): the birthplace of Kanakamuni Buddha, with an Ashoka pillar broken into two pieces.',
           'Sagarhawa (about 9 km north of Taulihawa): beside a long lake, where the Shakyas were killed by King Virudhaka. Their people later built stupas here in their memory.',
         ],
+      },
+      {
+        type: 'image',
+        src: photo('ride-tilaurakot-ruins'),
+        alt: 'Low brick foundations of the old palace in green grass, with big trees behind, at Tilaurakot',
+        caption: 'Kapilvastu Durbar at Tilaurakot. The palace where Siddhartha grew up.',
       },
       {
         type: 'note',
@@ -1112,7 +1222,7 @@ export const posts = [
       {
         type: 'note',
         label: 'A simple plan',
-        text: 'Day 1: Lumbini early in the morning, Sacred Garden and a few monasteries. Afternoon: ride to Kapilvastu for Tilaurakot and Kudan. Day 2: Devdaha or Ramagrama on your way out east.',
+        text: 'Day 1: Lumbini early in the morning, Sacred Garden and a few monasteries. Afternoon: ride to Kapilvastu for Kudan and Tilaurakot. Day 2: Devdaha or Ramagrama on your way out east.',
       },
       { type: 'link', to: '/blogs/itahari-to-lumbini-chitwan-janakpur-ride', text: 'Read the full ride to Lumbini and Kapilvastu' },
     ],
@@ -1129,6 +1239,16 @@ export const posts = [
     imageAlt: 'The white, many-domed Janaki Mandir with visitors in the courtyard',
     body: [
       'Janakpur is the city of Sita, and it is full of temples and ponds. We had one morning there on our ride, and this is how I would plan a day.',
+      {
+        type: 'route',
+        title: 'The day',
+        stops: [
+          { name: 'Janaki Mandir', place: 'Janaki Mandir, Janakpur, Nepal' },
+          { name: 'Railway station', place: 'Janakpurdham Railway Station, Nepal' },
+          { name: 'Dhanushadham', place: 'Dhanushadham, Dhanusha, Nepal' },
+        ],
+        summary: 'Dhanushadham is about 20 km north of Janakpur.',
+      },
 
       { type: 'heading', text: 'Morning: Janaki Mandir' },
       'Start at Janaki Mandir, the temple of Sita. It was built in 1910 by Queen Vrisha Bhanu of Tikamgarh, and mixes Mughal and Rajput styles. People also call it the Nau Lakha Mandir, after the nine lakh it is said to have cost.',
