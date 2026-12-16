@@ -68,7 +68,6 @@ onBeforeUnmount(() => clearInterval(timer))
 
         <!-- Social Links -->
         <div class="mt-8 flex flex-col space-y-3">
-          <span class="text-base font-bold text-stone-900">@sedaisandesh</span>
           <div class="flex gap-5 md:gap-4">
             <a href="https://www.instagram.com/sedaisandesh/" target="_blank" rel="noopener" aria-label="Instagram" class="text-stone-900 hover:text-stone-600">
               <Icon icon="fa6-brands:instagram" class="w-7 h-7" />
