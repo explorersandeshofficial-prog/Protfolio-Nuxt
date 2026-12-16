@@ -48,7 +48,7 @@ useSeoMeta({
   description: 'Most recent work by Sandesh Sedai.',
   ogTitle: 'My Projects — Sandesh Sedai',
   ogDescription: 'Most recent work by Sandesh Sedai.',
-  ogImage: pasalManager,
+  ogImage: absoluteUrl(pasalManager),
 })
 </script>
 

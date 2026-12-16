@@ -1,2 +1,4 @@
 User-Agent: *
 Disallow:
+
+Sitemap: https://sandeshsedai.com.np/sitemap.xml

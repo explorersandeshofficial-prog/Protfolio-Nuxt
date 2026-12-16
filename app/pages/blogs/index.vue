@@ -56,7 +56,7 @@ useSeoMeta({
     'Stories from the trail, notes on culture and things Sandesh Sedai learns while building for the web.',
   ogDescription:
     'Stories from the trail, notes on culture and things Sandesh Sedai learns while building for the web.',
-  ogImage: featured.image,
+  ogImage: absoluteUrl(featured.image),
 })
 </script>
 
