@@ -20,13 +20,10 @@ onBeforeUnmount(() => clearInterval(timer))
   <!-- Main Card Container -->
   <div class="max-w-7xl mx-4 sm:mx-8 min-[1344px]:mx-auto p-6 sm:p-8 bg-[#E5E0D8] border border-stone-800 my-6 md:my-8">
     <div class="grid grid-cols-1 md:grid-cols-2 gap-10 md:gap-12 items-center w-full">
-      <!-- Photo with an orange frame set behind it. First on phones, right side on bigger screens. -->
-      <div class="md:order-last pr-3 pb-3 md:pr-4 md:pb-4">
-        <div class="relative">
-          <div class="absolute inset-0 translate-x-3 translate-y-3 md:translate-x-4 md:translate-y-4 border-2 border-amber-500" aria-hidden="true"></div>
-          <div class="relative aspect-square overflow-hidden border border-stone-900 bg-stone-300">
-            <img src="@/assests/images/web/20260429_181909.jpg" width="1600" height="1200" fetchpriority="high" class="w-full h-full object-cover" alt="Sandesh Sedai" />
-          </div>
+      <!-- Photo. First on phones, right side on bigger screens. -->
+      <div class="md:order-last">
+        <div class="aspect-square overflow-hidden border border-stone-900 bg-stone-300">
+          <img src="@/assests/images/web/20260429_181909.jpg" width="1600" height="1200" fetchpriority="high" class="w-full h-full object-cover" alt="Sandesh Sedai" />
         </div>
       </div>
 
