@@ -27,6 +27,12 @@ import { Icon } from '@iconify/vue';
             <a href="https://www.facebook.com/sandesh.hero.94/" target="_blank" rel="noopener" aria-label="Facebook" class="text-stone-900 hover:text-stone-600">
               <Icon icon="fa6-brands:facebook" class="w-8 h-8" />
             </a>
+            <a href="https://www.linkedin.com/in/sandesh-sedai-68a415413/" target="_blank" rel="noopener" aria-label="LinkedIn" class="text-stone-900 hover:text-stone-600">
+              <Icon icon="fa6-brands:linkedin" class="w-8 h-8" />
+            </a>
+            <a href="mailto:explorersandeshofficial@gmail.com" aria-label="Email" class="text-stone-900 hover:text-stone-600">
+              <Icon icon="fa6-solid:envelope" class="w-8 h-8" />
+            </a>
           </div>
         </div>
       </div>
