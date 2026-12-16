@@ -159,7 +159,7 @@ useSeoMeta({
     </section>
 
     <!-- All stories -->
-    <section id="stories" class="mt-16 scroll-mt-6" aria-labelledby="stories-heading">
+    <section id="stories" class="mt-16 scroll-mt-24" aria-labelledby="stories-heading">
       <div class="flex flex-col md:flex-row md:items-end md:justify-between gap-4 mb-4">
         <h2 id="stories-heading" class="text-sm font-semibold uppercase tracking-widest text-stone-600">
           {{ searching ? 'Search results' : 'More stories' }}

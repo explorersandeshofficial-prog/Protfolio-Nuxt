@@ -131,7 +131,7 @@ useHead({
           <p v-if="typeof block === 'string'">{{ block }}</p>
 
           <!-- Section heading -->
-          <h2 v-else-if="block.type === 'heading'" :id="headingId(block.text)" class="scroll-mt-6 font-serif text-2xl md:text-3xl font-bold text-stone-900 pt-6">
+          <h2 v-else-if="block.type === 'heading'" :id="headingId(block.text)" class="scroll-mt-24 font-serif text-2xl md:text-3xl font-bold text-stone-900 pt-6">
             {{ block.text }}
           </h2>
 
