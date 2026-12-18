@@ -5,11 +5,18 @@ import { join } from 'node:path'
 
 const siteUrl = 'https://sandeshsedai.com.np'
 
-// Builds sitemap.xml: the list of every page that Google should know about.
-// Blog posts are read from app/data/posts, so new posts are added on their own.
-function buildSitemap(rootDir: string) {
+// The id of the "blog-comments" D1 database in Cloudflare. While it's empty,
+// the live site works as before and the comment box says comments are off.
+const commentsDatabaseId = ''
+
+// The public "site key" of the Cloudflare Turnstile robot check on the comment box.
+// While it's empty, the comment box has no robot check (comments still wait for approval).
+const turnstileSiteKey = ''
+
+// Reads the slug and date of every blog post in app/data/posts.
+function readPosts(rootDir: string) {
   const postsDir = join(rootDir, 'app/data/posts')
-  const posts = readdirSync(postsDir, { withFileTypes: true })
+  return readdirSync(postsDir, { withFileTypes: true })
     .filter((entry) => entry.isDirectory())
     .flatMap((folder) =>
       readdirSync(join(postsDir, folder.name))
@@ -21,6 +28,12 @@ function buildSitemap(rootDir: string) {
       date: text.match(/date:\s*'([^']+)'/)?.[1],
     }))
     .filter((post) => post.slug)
+}
+
+// Builds sitemap.xml: the list of every page that Google should know about.
+// Blog posts are read from app/data/posts, so new posts are added on their own.
+function buildSitemap(rootDir: string) {
+  const posts = readPosts(rootDir)
 
   const newest = posts.map((post) => post.date).filter(Boolean).sort().at(-1)
   const pages = [
@@ -49,6 +62,36 @@ export default defineNuxtConfig({
     'nitro:build:public-assets'(nitro) {
       writeFileSync(join(nitro.options.output.publicDir, 'sitemap.xml'), buildSitemap(nitro.options.rootDir))
     },
+  },
+
+  // Blog comments are saved in a Cloudflare D1 database called "blog-comments".
+  // On your computer (npm run dev) they go to a small file in .data instead.
+  nitro: {
+    experimental: { database: true },
+    database: {
+      comments: { connector: 'cloudflare-d1', options: { bindingName: 'COMMENTS_DB' } },
+    },
+    devDatabase: {
+      comments: { connector: 'node-sqlite', options: { name: 'comments' } },
+    },
+    cloudflare: {
+      wrangler: commentsDatabaseId
+        ? {
+            d1_databases: [
+              { binding: 'COMMENTS_DB', database_name: 'blog-comments', database_id: commentsDatabaseId },
+            ],
+          }
+        : {},
+    },
+    // The server checks new comments against this list of real post addresses.
+    virtual: {
+      '#blog-slugs': () =>
+        `export default ${JSON.stringify(readPosts(process.cwd()).map((post) => post.slug))}`,
+    },
+  },
+
+  runtimeConfig: {
+    public: { turnstileSiteKey },
   },
 
   css: ['~/assests/css/main.css'],

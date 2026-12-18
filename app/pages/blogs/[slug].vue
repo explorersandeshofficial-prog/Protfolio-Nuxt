@@ -284,6 +284,8 @@ useHead({
       </div>
     </article>
 
+    <BlogComments :slug="post.slug" />
+
     <section class="mt-16 border-t border-stone-800 pt-8" aria-labelledby="more-heading">
       <h2 id="more-heading" class="text-sm font-semibold uppercase tracking-widest text-stone-600">
         Keep reading
