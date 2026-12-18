@@ -7,11 +7,12 @@ const siteUrl = 'https://sandeshsedai.com.np'
 
 // The id of the "blog-comments" D1 database in Cloudflare. While it's empty,
 // the live site works as before and the comment box says comments are off.
-const commentsDatabaseId = ''
+const commentsDatabaseId = '6c5bd7d1-ce99-4a5f-8b82-a2297cbbe448'
 
 // The public "site key" of the Cloudflare Turnstile robot check on the comment box.
 // While it's empty, the comment box has no robot check (comments still wait for approval).
-const turnstileSiteKey = ''
+// Only used on the live site: the robot check only works on sandeshsedai.com.np.
+const turnstileSiteKey = process.env.NODE_ENV === 'production' ? '0x4AAAAAAG1ZADPHiE1t4uMg' : ''
 
 // Reads the slug and date of every blog post in app/data/posts.
 function readPosts(rootDir: string) {
