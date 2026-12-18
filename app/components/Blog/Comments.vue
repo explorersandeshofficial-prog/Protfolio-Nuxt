@@ -51,6 +51,12 @@ async function send() {
   }
 }
 
+// The robot check can only be used once, so get a fresh one for the next comment.
+function writeAnother() {
+  sent.value = false
+  window.turnstile?.reset()
+}
+
 const countLabel = computed(() => {
   const count = comments.value.length
   return count === 1 ? '1 comment' : `${count} comments`
@@ -77,12 +83,13 @@ const countLabel = computed(() => {
     <div v-if="sent" class="mt-6 border border-stone-800 bg-[#E5E0D8] p-5" role="status">
       <p class="flex items-center gap-2 font-semibold"><Check :size="18" /> Thanks! Your comment was sent.</p>
       <p class="mt-1 text-stone-700">It will show here once Sandesh has read it.</p>
-      <button type="button" class="mt-3 text-sm font-semibold underline underline-offset-4 hover:no-underline cursor-pointer" @click="sent = false">
+      <button type="button" class="mt-3 text-sm font-semibold underline underline-offset-4 hover:no-underline cursor-pointer" @click="writeAnother">
         Write another comment
       </button>
     </div>
 
-    <form v-else ref="form" class="mt-6 border border-stone-800 bg-[#E5E0D8] p-5" @submit.prevent="send">
+    <!-- v-show, not v-if: the robot check box must stay on the page to be reused. -->
+    <form v-show="!sent" ref="form" class="mt-6 border border-stone-800 bg-[#E5E0D8] p-5" @submit.prevent="send">
       <p class="font-semibold">Leave a comment</p>
 
       <label class="block mt-4">
